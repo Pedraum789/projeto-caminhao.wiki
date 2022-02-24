@@ -21,7 +21,7 @@ OBS: Empresas de logística também podem solicitar os serviços para atender a 
 
 
 ### **Comércios em geral**
-* Os comerciantes podem necessitar do serviço para a realizar a retirada de materiais de seus produtos em grandes centros de distribuição.
+* Os comerciantes podem necessitar do serviço para a realizar a retirada de produtos ou/e materiais em grandes centros de distribuição, podendo escolher o preço do serviço e escolhendo o motorista. Atingindo mercados, açougues, bares, restaurantes e lojas.
 
  
 Pensar: Valor pelo custo do pedido (ursinho no caminhão)
