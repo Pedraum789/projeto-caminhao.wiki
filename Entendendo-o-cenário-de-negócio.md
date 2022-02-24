@@ -12,15 +12,16 @@ Os usuários do aplicativo serão: pessoas físicas (mudanças, ONG de doação)
 * Solicitação de fretes onde haja dificuldade de realizar em um veículo de passeio, como exemplo temos: mudanças, transporte de materiais de construção em grande quantidades ou muito pesados e doações.
 
 ### **Empresas**
-* Quaisquer solicitação de fretes por empresas que necessitam de atendimento rápido, pois qualquer veículo próximo que atenda a necessidade da carga pode atender a solicitação. Como exemplo, empresas mais afastadas de grandes centros ou empresas na rota de algum outro prestador de serviço.
+* Quaisquer solicitação de fretes por empresas que necessitam de atendimento rápido, pois qualquer veículo próximo que atenda a necessidade da carga pode atender a solicitação. Como exemplo, empresas mais afastadas de grandes centros ou empresas na rota de algum outro prestador de serviço. 
+OBS: Empresas de logística também podem solicitar os serviços para atender a alguma alta na demanda, ocasionada periodicamente ou por problemas internos. Desta forma, evitam a compra de novos veículos e contratações apenas para atender a demanda em algum pico esporádico ou inesperado.
 
 
-## **Fazendeiros**
+### **Fazendeiros**
 * Pensando na necessidade ágil de entrega das cargas, os fazendeiros podem contratar o prestador de serviço um dia, ou mais, antes da entrega sem a necessidade de realizar diversos contatos na busca de algum prestador de serviço, correndo o risco de perder a sua carga devido ao atraso na retirada da mercadoria.
 
 
-## **Comércios em geral**
-
+### **Comércios em geral**
+* Os comerciantes podem necessitar do serviço para a realizar a retirada de materiais de seus produtos em grandes centros de distribuição.
 
  
 Pensar: Valor pelo custo do pedido (ursinho no caminhão)
