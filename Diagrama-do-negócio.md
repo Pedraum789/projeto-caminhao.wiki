@@ -5,3 +5,4 @@
 
 
 ## **Diagrama de solicitação de caminhão**
+![image (1)](https://user-images.githubusercontent.com/35739467/156670940-e7526f78-8d67-4bdc-b2e6-7022ce93d5fe.png)
