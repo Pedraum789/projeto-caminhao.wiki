@@ -3,7 +3,7 @@
 ![cadastro cliente](https://user-images.githubusercontent.com/35739467/157774618-cf8d9e13-5825-4464-967d-df1106a6296e.png)
 
 ## **Cadastro caminhoneiro**
-![cadastro caminhoneiro](https://user-images.githubusercontent.com/35739467/157774624-ba683d26-eb02-4287-83a5-1bc92ef05a48.png)
+![image](https://user-images.githubusercontent.com/35739467/158909141-17057b84-5c6d-40b9-be25-0b01dd4161d6.png)
 
 ## **Cadastro caminhão**
 ![image](https://user-images.githubusercontent.com/35739467/158909041-49f9e35b-11da-45c9-bfc9-60f57995d862.png)
