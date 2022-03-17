@@ -8,5 +8,5 @@
 ### **Caminhoneiro escolhendo o frente**
 ![image](https://user-images.githubusercontent.com/35739467/158907724-c2fe2819-614c-48c1-bb7b-b7e9a9f4c21f.png)
 
-## **Diagrama de solicitação de caminhão**
+## **Cliente solicitando um caminhoneiro**
 ![image (1)](https://user-images.githubusercontent.com/35739467/156670940-e7526f78-8d67-4bdc-b2e6-7022ce93d5fe.png)
