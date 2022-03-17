@@ -11,6 +11,9 @@
 ## **Caminhoneiro escolhendo o frente**
 ![image](https://user-images.githubusercontent.com/35739467/158909997-dcb80a5c-4d43-475d-96ea-96a35be8c2f5.png)
 
+## **Cliente solicitando um caminhoneiro**
+![image](https://user-images.githubusercontent.com/35739467/158910183-fb4e8428-1ac8-4cb6-9eaf-c2783fb323bc.png)
+
 ## **Retirada do frete**
 ![image](https://user-images.githubusercontent.com/35739467/158910888-21e88445-9d4e-4921-b66a-b68fa452523c.png)
 
@@ -22,7 +25,4 @@
 
 ## **Cancelamento cliente**
 ![image](https://user-images.githubusercontent.com/35739467/158911424-47f71c49-d4a6-438e-bec8-bc67e892b425.png)
-
-## **Cliente solicitando um caminhoneiro**
-![image](https://user-images.githubusercontent.com/35739467/158910183-fb4e8428-1ac8-4cb6-9eaf-c2783fb323bc.png)
 
