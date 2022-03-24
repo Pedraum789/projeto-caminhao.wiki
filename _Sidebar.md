@@ -1,10 +1,27 @@
 # [**Truck in route**][home]
-### [Entendo o cenário de negócio][entendendoonegocio]
-### [Diagrama do negócio][diagramadonegocio]
+* [Entendo o cenário de negócio][entendendoonegocio]
+* [Diagrama do negócio][diagramadonegocio]
+
+## **Telas**
+* [Cadastro cliente][cadastrocliente]
+* [Cadastro caminhoneiro][cadastrocaminhoneiro]
+* [Cadastro do caminhão][cadastrodocaminhao]
+* [Escolha do frete (caminhoneiro)][escolhadofretecaminhoneiro]
+* [Cadastro do frete (cliente)][cadastrodofretecliente]
+* [Acompanhamento do frete][acompanhamentodofrete]
+
 
 [home]: https://github.com/Pedraum789/projeto-caminhao/wiki
 [entendendoonegocio]: https://github.com/Pedraum789/projeto-caminhao/wiki/Entendendo-o-cen%C3%A1rio-de-neg%C3%B3cio
 [diagramadonegocio]: https://github.com/Pedraum789/projeto-caminhao/wiki/Diagrama-do-neg%C3%B3cio
+
+
+[cadastrocliente]: https://google.com
+[cadastrocaminhoneiro]: https://google.com
+[cadastrodocaminhao]: https://google.com
+[escolhadofretecaminhoneiro]: https://google.com
+[cadastrodofretecliente]: https://google.com
+[acompanhamentodofrete]: https://google.com
 
 
 
