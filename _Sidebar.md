@@ -1,5 +1,6 @@
 # Truck in route
 * [Truck in route][home]
+** [Truck in route][home]
 * [Entendo o cenário de negócio][entendendoonegocio]
 * [Diagrama do negócio][diagramadonegocio]
 
@@ -8,6 +9,4 @@
 [diagramadonegocio]: https://github.com/Pedraum789/projeto-caminhao/wiki/Diagrama-do-neg%C3%B3cio
 
 
-features:
-- title: Simplicity First
-  details: Minimal setup with markdown-centered project structure helps you focus on writing.
+
