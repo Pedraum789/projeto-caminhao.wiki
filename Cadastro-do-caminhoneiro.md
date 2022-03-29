@@ -1,4 +1,4 @@
-## **Informações necessárias**
+## **Informações Pessoais do prestador de serviços**
 
 Para que um prestador de serviço comece a atender os fretes cadastrados na nossa plataforma, desenvolvemos um espaço para que ele realize o seu cadastro, informando informações pessoais, sendo que algumas informações são obrigatórias como exemplo, Nome, CNH e endereço de e-mail.
 
