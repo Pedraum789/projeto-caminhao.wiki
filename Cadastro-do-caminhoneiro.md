@@ -7,4 +7,4 @@ Abaixo, um exemplo da tela que será apresentada ao prestador de serviços duran
 
 ![image](https://user-images.githubusercontent.com/73506802/160683748-d601938a-bc0b-46e3-a551-365ac024416c.png)
 
-*Desenvolvido por: Pedro Braga.
+*Desenvolvido por: Pedro Braga
