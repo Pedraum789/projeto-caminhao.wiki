@@ -19,7 +19,7 @@
 [cadastrocliente]: https://google.com
 [cadastrocaminhoneiro]: https://github.com/Pedraum789/projeto-caminhao/wiki/Cadastro-do-caminhoneiro
 [cadastrodocaminhao]: https://github.com/Pedraum789/projeto-caminhao/wiki/Cadastro-do-caminh%C3%A3o
-[escolhadofretecaminhoneiro]: https://google.com
+[escolhadofretecaminhoneiro]: https://github.com/Pedraum789/projeto-caminhao/wiki/Escolha-do-frete
 [cadastrodofretecliente]: https://github.com/Pedraum789/projeto-caminhao/wiki/Cadastro-do-Frete
 [acompanhamentodofrete]: https://google.com
 
