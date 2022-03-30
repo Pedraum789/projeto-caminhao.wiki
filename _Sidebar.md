@@ -16,7 +16,7 @@
 [diagramadonegocio]: https://github.com/Pedraum789/projeto-caminhao/wiki/Diagrama-do-neg%C3%B3cio
 
 
-[cadastrocliente]: https://google.com
+[cadastrocliente]: https://github.com/Pedraum789/projeto-caminhao/wiki/Cadastro-Cliente
 [cadastrocaminhoneiro]: https://github.com/Pedraum789/projeto-caminhao/wiki/Cadastro-do-caminhoneiro
 [cadastrodocaminhao]: https://github.com/Pedraum789/projeto-caminhao/wiki/Cadastro-do-caminh%C3%A3o
 [escolhadofretecaminhoneiro]: https://github.com/Pedraum789/projeto-caminhao/wiki/Escolha-do-frete
