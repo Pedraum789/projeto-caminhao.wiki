@@ -1,6 +1,6 @@
 ## **Ao instalar o app**
 
-Quando o usuário abrir o app, deve aparecer uma tela de cadastro
+Quando o caminhoneiro abrir o app, deve aparecer uma tela de cadastro
 
 ## **Tela**
 ![image](https://user-images.githubusercontent.com/35739467/161164692-ac700df0-f55a-4786-936b-4ee46ce66252.png)
