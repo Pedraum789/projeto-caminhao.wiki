@@ -5,6 +5,9 @@ Além do cadastro do prestador de serviço, também será exigido o cadastro do 
 
 ![image](https://user-images.githubusercontent.com/73506802/160685659-c7e0becc-99c6-40e1-93fe-9e3f53b158fb.png)
 
+![image](https://user-images.githubusercontent.com/73506802/161165665-50be00ac-b05d-4f59-a642-a57e39f252b3.png)
+
+
 Um prestador de serviço pode cadastrar um ou mais veículos em seu nome.
 
 *Desenvolvido por: Pedro Braga
