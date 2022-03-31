@@ -9,10 +9,10 @@ Nessa tela mostramos:
 
 Vale lembra que ao selecionar o frete, ele ficará com uma cor mais escura. 
 
-Logo após a seleção, o caminhoneiro deve confirmar o frete escolhido.
+Logo após a seleção, o caminhoneiro deve confirmar o frete escolhido. Onde será direcionado para a tela dos detalhes.
 
 ## Tela - Escolha do frete
-![image](https://user-images.githubusercontent.com/35739467/160945406-bae3d6a2-96c5-49e3-8451-bb849d39f0c4.png)
+![image](https://user-images.githubusercontent.com/35739467/161167022-b1d11765-16ed-4375-a1c9-b6de59a657dd.png)
 
 Ao clicar em "Mais detalhes" será direcionado para a tela com mais detalhes, onde será possível ver os detalhes do frete.
 
