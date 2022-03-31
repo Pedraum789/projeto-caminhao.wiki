@@ -23,7 +23,7 @@
 [escolhadofretecaminhoneiro]: https://github.com/Pedraum789/projeto-caminhao/wiki/Escolha-do-frete-(caminhoneiro)
 [cadastrodofretecliente]: https://github.com/Pedraum789/projeto-caminhao/wiki/Cadastro-do-Frete
 [acompanhamentodofrete]: https://github.com/Pedraum789/projeto-caminhao/wiki/Acompanhamento-do-frete
-[painelcaminoneiro]https://github.com/Pedraum789/projeto-caminhao/wiki/Visualiza%C3%A7%C3%A3o-do-Caminhoneiro
+[painelcaminoneiro]: https://github.com/Pedraum789/projeto-caminhao/wiki/Visualiza%C3%A7%C3%A3o-do-Caminhoneiro
 
 
 
