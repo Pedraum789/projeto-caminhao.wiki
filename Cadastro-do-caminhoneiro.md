@@ -17,6 +17,9 @@ Abaixo, um exemplo da tela que será apresentada ao prestador de serviços duran
 
 ![image](https://user-images.githubusercontent.com/73506802/160683748-d601938a-bc0b-46e3-a551-365ac024416c.png)
 
+![image](https://user-images.githubusercontent.com/73506802/161165053-50ad03fe-3a6a-455e-b00c-538d3ba5b1cd.png)
+
+
 Após o preenchimento correto, uma confirmação é enviada ao e-mail cadastrado solicitando a confirmação do e-mail e assim, o usuário irá ter acesso aos fretes disponíveis em nossa plataforma.
 
 *Desenvolvido por: Pedro Braga
