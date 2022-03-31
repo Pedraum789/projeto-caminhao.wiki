@@ -1,3 +1,11 @@
+## **Ao instalar o app**
+
+Quando o usuário abrir o app, deve aparecer uma tela de cadastro
+
+## **Tela**
+![image](https://user-images.githubusercontent.com/35739467/161164692-ac700df0-f55a-4786-936b-4ee46ce66252.png)
+
+
 ## **Informações Pessoais do prestador de serviços**
 
 Para que um prestador de serviço comece a atender os fretes cadastrados na nossa plataforma, desenvolvemos um espaço para que ele realize o seu cadastro, informando informações pessoais, sendo que algumas informações são obrigatórias como exemplo, Nome, CNH e endereço de e-mail.
