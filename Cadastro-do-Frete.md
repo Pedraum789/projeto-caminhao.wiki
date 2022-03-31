@@ -3,7 +3,7 @@ Após o cadastro, caso o usuário deseje realizar o cadastro de um frete será s
 
 Obs: Todas as informações são necessárias.
 
-## ** Tela **
+## **Tela**
 
 ![image](https://user-images.githubusercontent.com/73506802/160689882-9c467c3d-a42d-423d-9d45-91027e9b9a26.png)
 
