@@ -9,7 +9,9 @@
 * [Painel do Cliente][painelcliente]
 * [Cadastro do caminhão][cadastrodocaminhao]
 * [Escolha do frete (caminhoneiro)][escolhadofretecaminhoneiro]
-  * [Escolha do frete (caminhoneiro)][escolhadofretecaminhoneiro]
+  * [Escolhadofrete][https://github.com/Pedraum789/projeto-caminhao/wiki/Escolha-do-frete-(caminhoneiro)#tela---escolha-do-frete]
+  * [Maisdetalhes][https://github.com/Pedraum789/projeto-caminhao/wiki/Escolha-do-frete-(caminhoneiro)#tela---mais-detalhes]
+  * [Buscar][https://github.com/Pedraum789/projeto-caminhao/wiki/Escolha-do-frete-(caminhoneiro)#tela---buscar]
 * [Cadastro do frete (cliente)][cadastrodofretecliente]
 * [Acompanhamento do frete][acompanhamentodofrete]
 
