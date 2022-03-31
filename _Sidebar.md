@@ -9,6 +9,7 @@
 * [Painel do Cliente][painelcliente]
 * [Cadastro do caminhão][cadastrodocaminhao]
 * [Escolha do frete (caminhoneiro)][escolhadofretecaminhoneiro]
+* * [Escolha do frete (caminhoneiro)][escolhadofretecaminhoneiro]
 * [Cadastro do frete (cliente)][cadastrodofretecliente]
 * [Acompanhamento do frete][acompanhamentodofrete]
 
