@@ -19,16 +19,14 @@
 [home]: https://github.com/Pedraum789/projeto-caminhao/wiki
 [entendendoonegocio]: https://github.com/Pedraum789/projeto-caminhao/wiki/Entendendo-o-cen%C3%A1rio-de-neg%C3%B3cio
 [diagramadonegocio]: https://github.com/Pedraum789/projeto-caminhao/wiki/Diagrama-do-neg%C3%B3cio
-
-
 [cadastrocliente]: https://github.com/Pedraum789/projeto-caminhao/wiki/Cadastro-Cliente
 [cadastrocaminhoneiro]: https://github.com/Pedraum789/projeto-caminhao/wiki/Cadastro-do-caminhoneiro
 [cadastrodocaminhao]: https://github.com/Pedraum789/projeto-caminhao/wiki/Cadastro-do-caminh%C3%A3o
 [escolhadofretecaminhoneiro]: https://github.com/Pedraum789/projeto-caminhao/wiki/Escolha-do-frete-(caminhoneiro)
 
-[escolhadofrete[https://github.com/Pedraum789/projeto-caminhao/wiki/Escolha-do-frete-(caminhoneiro)#tela---escolha-do-frete]
-[maisdetalhes][https://github.com/Pedraum789/projeto-caminhao/wiki/Escolha-do-frete-(caminhoneiro)#tela---mais-detalhes]
-[buscar][https://github.com/Pedraum789/projeto-caminhao/wiki/Escolha-do-frete-(caminhoneiro)#tela---buscar]
+[escolhadofrete]: https://github.com/Pedraum789/projeto-caminhao/wiki/Escolha-do-frete-(caminhoneiro)#tela---escolha-do-frete
+[maisdetalhes]: https://github.com/Pedraum789/projeto-caminhao/wiki/Escolha-do-frete-(caminhoneiro)#tela---mais-detalhes
+[buscar]: https://github.com/Pedraum789/projeto-caminhao/wiki/Escolha-do-frete-(caminhoneiro)#tela---buscar
 
 [cadastrodofretecliente]: https://github.com/Pedraum789/projeto-caminhao/wiki/Cadastro-do-Frete
 [acompanhamentodofrete]: https://github.com/Pedraum789/projeto-caminhao/wiki/Acompanhamento-do-frete
