@@ -26,4 +26,7 @@ Caso o caminhoneiro aceite o frete, ele irá clicar em "Escolher frete", onde se
 
 Ao clicar em buscar, será direcionado para a tela de busca do frete, onde será possível rastrear.
 
+## Tela - Rastreio
+![image](https://user-images.githubusercontent.com/35739467/161169324-8ecf48fd-24e7-4d7d-821e-a068ffceb359.png)
+
 **Desenvolvido por: Pedro Henrique Guilherme Sanchez**
