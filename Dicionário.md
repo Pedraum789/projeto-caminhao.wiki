@@ -44,15 +44,27 @@
 
 ## Frete
 
+| Atributos  |  Descrição  |
+| ------------------- | ------------------- |
+|  cd_frete|  Célula de conteúdo |
+|  horario_frete |  Célula de conteúdo |
+|  endereco |  Célula de conteúdo |
+|  bairro |  Célula de conteúdo |
+|  referencia |  Célula de conteúdo |
+|  dt_entrega |  Célula de conteúdo |
+|  dt_cadastro |  Célula de conteúdo |
+|  valor |  Célula de conteúdo |
+|  dt_pagamento |  Célula de conteúdo |
 
 
 ## Histórico de pagamento
 
-| Atributos  |  Decrição  |
+| Atributos  |  Descrição  |
 | ------------------- | ------------------- |
 |  cd_pagamento |  Célula de conteúdo |
 |  cd_frete |  Célula de conteúdo |
-|   |  Célula de conteúdo |
+|  valor |  Célula de conteúdo |
+|  dt_pagamento |  Célula de conteúdo |
 
 
 ## Ocorrências
