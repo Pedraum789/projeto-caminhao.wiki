@@ -15,7 +15,7 @@
 
 ## Caminhoneiro
 
-| Atributos  |  Decrição  |
+| Atributos  |  Descrição  |
 | ------------------- | ------------------- |
 |  cd_caminhoneiro|  Célula de conteúdo |
 |  nm_caminhoneiro|  Célula de conteúdo |
@@ -37,10 +37,20 @@
 
 ## Histórico de pagamento
 
+| Atributos  |  Decrição  |
+| ------------------- | ------------------- |
+|  cd_pagamento |  Célula de conteúdo |
+|  cd_frete |  Célula de conteúdo |
+|   |  Célula de conteúdo |
 
 
 ## Ocorrências
 
+| Atributos  |  Descrição  |
+| ------------------- | ------------------- |
+|  cd_ocorrencia |  Célula de conteúdo |
+|  descricao |  Célula de conteúdo |
+|  telefone |  Célula de conteúdo |
 
 
 ## Avaliações do serviço
