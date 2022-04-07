@@ -1,4 +1,4 @@
-## Cliente
+## Classe Cliente
 
 | Atributos  |  Descrição  |
 | ------------------- | ------------------- |
@@ -13,7 +13,7 @@
 |  dt_cadastro |  Data do cadastro do cliente |
 
 
-## Caminhoneiro
+## Classe Caminhoneiro
 
 | Atributos  |  Descrição  |
 | ------------------- | ------------------- |
@@ -28,7 +28,7 @@
 |  tel_cliente |  Telefone do caminhoneiro |
 |  dt_cadastro |  Data do cadastro do caminhoneiro|
 
-## Caminhão
+## Classe Caminhão
 
 | Atributos  |  Descrição  |
 | ------------------- | ------------------- |
@@ -43,7 +43,7 @@
 
 
 
-## Frete
+## Classe Frete
 
 | Atributos  |  Descrição  |
 | ------------------- | ------------------- |
@@ -58,7 +58,7 @@
 |  dt_pagamento |  Célula de conteúdo |
 
 
-## Histórico de pagamento
+## Classe Histórico de pagamento
 
 | Atributos  |  Descrição  |
 | ------------------- | ------------------- |
@@ -68,7 +68,7 @@
 |  dt_pagamento |  Célula de conteúdo |
 
 
-## Ocorrências
+## Classe Ocorrências
 
 | Atributos  |  Descrição  |
 | ------------------- | ------------------- |
@@ -77,7 +77,7 @@
 |  telefone |  Célula de conteúdo |
 
 
-## Avaliações do serviço
+## Classe Avaliações do serviço
 
 | Atributos  |  Descrição  |
 | ------------------- | ------------------- |
