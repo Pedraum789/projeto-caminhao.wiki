@@ -15,7 +15,17 @@
 
 ## Caminhoneiro
 
-
+| Atributos  |  Decrição  |
+| ------------------- | ------------------- |
+|  cd_caminhoneiro|  Célula de conteúdo |
+|  nm_caminhoneiro|  Célula de conteúdo |
+|  cpf_caminhoneiro|  Célula de conteúdo |
+|  dt_caminhoneiro |  Célula de conteúdo |
+|  endereco_caminhoneiro |  Célula de conteúdo |
+|  email_caminhoneiro |  Célula de conteúdo |
+|  cnh_caminhoneiro |  Célula de conteúdo |
+|  tel_cliente |  Célula de conteúdo |
+|  dt_cadastro |  Célula de conteúdo |
 
 ## Caminhão
 
