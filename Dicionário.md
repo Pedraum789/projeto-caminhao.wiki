@@ -1,7 +1,8 @@
 ## Cliente
 
-| Atributos  |  Decrição  |
+| Atributos  |  Descrição  |
 | ------------------- | ------------------- |
+|  cd_cliente |  Célula de conteúdo |
 |  nm_cliente |  Célula de conteúdo |
 |  cpf_cliente |  Célula de conteúdo |
 |  dt_nascimento |  Célula de conteúdo |
@@ -34,4 +35,9 @@
 
 ## Avaliações do serviço
 
+| Atributos  |  Descrição  |
+| ------------------- | ------------------- |
+|  cd_avaliacao |  Célula de conteúdo |
+|  num_estrelas |  Célula de conteúdo |
+|  descricao |  Célula de conteúdo |
 
