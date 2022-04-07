@@ -46,8 +46,8 @@
 
 | Atributos  |  Descrição  |
 | ------------------- | ------------------- |
-|  cd_frete|  Célula de conteúdo |
-|  horario_frete |  Célula de conteúdo |
+|  cd_frete|  Código do frete |
+|  horario_frete |  Horário que o frete estará disponível |
 |  endereco |  Célula de conteúdo |
 |  bairro |  Célula de conteúdo |
 |  referencia |  Célula de conteúdo |
