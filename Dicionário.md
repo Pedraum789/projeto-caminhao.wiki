@@ -47,7 +47,8 @@
 
 | Atributos  |  Descrição  |
 | ------------------- | ------------------- |
-|  cd_frete|  Código do frete |
+|  cd_frete |  Código do frete |
+|  cd_cliente |  Código do frete |
 |  horario_frete |  Horário que o frete estará disponível |
 |  endereco |  Célula de conteúdo |
 |  bairro |  Célula de conteúdo |
@@ -63,6 +64,7 @@
 | Atributos  |  Descrição  |
 | ------------------- | ------------------- |
 |  cd_pagamento |  Célula de conteúdo |
+|  cd_ usuario |  Célula de conteúdo |
 |  cd_frete |  Célula de conteúdo |
 |  valor |  Célula de conteúdo |
 |  dt_pagamento |  Célula de conteúdo |
@@ -73,6 +75,7 @@
 | Atributos  |  Descrição  |
 | ------------------- | ------------------- |
 |  cd_ocorrencia |  Célula de conteúdo |
+|  cd_usuario |  Célula de conteúdo |
 |  descricao |  Célula de conteúdo |
 |  telefone |  Célula de conteúdo |
 
@@ -82,6 +85,7 @@
 | Atributos  |  Descrição  |
 | ------------------- | ------------------- |
 |  cd_avaliacao |  Célula de conteúdo |
+|  cd_cliente |  Célula de conteúdo |
 |  num_estrelas |  Célula de conteúdo |
 |  descricao |  Célula de conteúdo |
 
