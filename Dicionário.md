@@ -1,8 +1,15 @@
 ## Cliente
-Atributos	Descrição
-data	Data disponível para consulta veterinária
-localidade	Endereco completo pré-cadastrado
-hora	Horário da consulta veterinária
+
+| Atributos  |  Decrição  |
+| ------------------- | ------------------- |
+|  nm_cliente |  Célula de conteúdo |
+|  cpf_cliente |  Célula de conteúdo |
+|  dt_nascimento |  Célula de conteúdo |
+|  endereco |  Célula de conteúdo |
+|  email_cliente |  Célula de conteúdo |
+|  tel_cliente |  Célula de conteúdo |
+|  rede_social_cliente |  Célula de conteúdo |
+|  dt_cadastro |  Célula de conteúdo |
 
 
 ## Caminhoneiro
