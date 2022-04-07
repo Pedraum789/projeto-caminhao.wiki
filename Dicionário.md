@@ -29,6 +29,17 @@
 
 ## Caminhão
 
+| Atributos  |  Descrição  |
+| ------------------- | ------------------- |
+|  cd_caminhao|  Célula de conteúdo |
+|  placa_caminhao|  Célula de conteúdo |
+|  cat_caminhao|  Célula de conteúdo |
+|  cor_caminhao |  Célula de conteúdo |
+|  eix_caminhao |  Célula de conteúdo |
+|  mod_caminhao |  Célula de conteúdo |
+|  vol_caminhao |  Célula de conteúdo |
+|  cap_caminhao |  Célula de conteúdo |
+
 
 
 ## Frete
