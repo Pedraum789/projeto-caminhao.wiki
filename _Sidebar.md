@@ -13,6 +13,8 @@
 * [Acompanhamento do frete][acompanhamentodofrete]
 
 ## **Diagramas**
+* [Casos de Uso][casosdeuso]
+* [Dicionário][dicionario]
 
 [home]: https://github.com/Pedraum789/projeto-caminhao/wiki
 [entendendoonegocio]: https://github.com/Pedraum789/projeto-caminhao/wiki/Entendendo-o-cen%C3%A1rio-de-neg%C3%B3cio
@@ -25,6 +27,8 @@
 [acompanhamentodofrete]: https://github.com/Pedraum789/projeto-caminhao/wiki/Acompanhamento-do-frete
 [painelcaminoneiro]: https://github.com/Pedraum789/projeto-caminhao/wiki/Visualiza%C3%A7%C3%A3o-do-Caminhoneiro
 [painelcliente]: https://github.com/Pedraum789/projeto-caminhao/wiki/Painel-do-Cliente
+[casosdeuso]: https://github.com/Pedraum789/projeto-caminhao/wiki/Casos-de-Uso
+[dicionario]: https://github.com/Pedraum789/projeto-caminhao/wiki/Dicion%C3%A1rio
 
 
 
