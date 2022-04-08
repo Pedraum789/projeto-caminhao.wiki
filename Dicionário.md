@@ -58,7 +58,6 @@
 |  dt_entrega |  Célula de conteúdo |
 |  dt_cadastro |  Célula de conteúdo |
 |  valor |  Célula de conteúdo |
-|  dt_pagamento |  Célula de conteúdo |
 
 
 ## Classe Histórico de pagamento
@@ -69,7 +68,6 @@
 |  _cd_cliente_ |  Célula de conteúdo |
 |  _cd_caminhoneiro_ |  Célula de conteúdo |
 |  _cd_frete_ |  Célula de conteúdo |
-|  valor |  Célula de conteúdo |
 |  dt_pagamento |  Célula de conteúdo |
 
 
