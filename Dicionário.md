@@ -12,7 +12,6 @@
 |  rede_social_cliente |  Rede social do cliente |
 |  dt_cadastro |  Data do cadastro do cliente |
 
-
 ## Classe Caminhoneiro
 
 | Atributos  |  Descrição  |
@@ -42,8 +41,6 @@
 |  vol_caminhao |  Volume máximo (m³) do caminhão |
 |  cap_caminhao |  Capacidade máxima (t) do caminhão|
 
-
-
 ## Classe Frete
 
 | Atributos  |  Descrição  |
@@ -59,36 +56,31 @@
 |  dt_cadastro |  Célula de conteúdo |
 |  valor |  Célula de conteúdo |
 
-
 ## Classe Histórico de pagamento
 
 | Atributos  |  Descrição  |
 | ------------------- | ------------------- |
 |  **cd_pagamento** |  Célula de conteúdo |
-|  _cd_cliente_ |  Célula de conteúdo |
-|  _cd_caminhoneiro_ |  Célula de conteúdo |
 |  _cd_frete_ |  Célula de conteúdo |
 |  dt_pagamento |  Célula de conteúdo |
-
 
 ## Classe Ocorrências
 
 | Atributos  |  Descrição  |
 | ------------------- | ------------------- |
 |  **cd_ocorrencia** |  Célula de conteúdo |
-|  _cd_usuario_ |  Célula de conteúdo |
 |  _cd_frete_ |  Código do frete |
+|  tipo_usuario |  Código do frete |
 |  descricao |  Célula de conteúdo |
 |  telefone |  Célula de conteúdo |
-
 
 ## Classe Avaliações do serviço
 
 | Atributos  |  Descrição  |
 | ------------------- | ------------------- |
 |  **cd_avaliacao** |  Célula de conteúdo |
-|  _cd_cliente_ |  Célula de conteúdo |
-|  _cd_caminhoneiro_ |  Célula de conteúdo |
+|  _cd_frete_ |  Código do frete |
+|  tipo_usuario |  Código do frete |
 |  num_estrelas |  Célula de conteúdo |
 |  descricao |  Célula de conteúdo |
 
