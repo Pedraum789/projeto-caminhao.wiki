@@ -2,7 +2,7 @@
 
 | Atributos  |  Descrição  |
 | ------------------- | ------------------- |
-|  cd_cliente |  Código ID do cliente |
+|  **cd_cliente** |  Código ID do cliente |
 |  nm_cliente |  Nome completo do cliente |
 |  cpf_cliente |  Número do cadastro de pessoa física do cliente |
 |  dt_nascimento |  Data de nascimento do cliente |
@@ -17,7 +17,7 @@
 
 | Atributos  |  Descrição  |
 | ------------------- | ------------------- |
-|  cd_caminhoneiro|  Código ID do caminhoneiro|
+|  **cd_caminhoneiro**|  Código ID do caminhoneiro|
 |  nm_caminhoneiro|  Nome completo do caminhoneiro |
 |  cpf_caminhoneiro|  Número do cadastro de pessoa física do caminhoneiro|
 |  dt_caminhoneiro |  Data de nascimento do caminhoneiro |
@@ -32,8 +32,8 @@
 
 | Atributos  |  Descrição  |
 | ------------------- | ------------------- |
-|  cd_caminhao|  Código ID do caminhão |
-|  cd_caminhoneiro |  Código ID do caminhoneiro |
+|  **cd_caminhao**|  Código ID do caminhão |
+|  _cd_caminhoneiro_ |  Código ID do caminhoneiro |
 |  placa_caminhao|  Placa do caminhão |
 |  cat_caminhao|  Categoria do caminhão |
 |  cor_caminhao |  Cor do caminhão|
@@ -48,9 +48,9 @@
 
 | Atributos  |  Descrição  |
 | ------------------- | ------------------- |
-|  cd_frete |  Código do frete |
-|  cd_cliente |  Código do frete |
-|  **_cd_caminhoneiro_** |  Código do frete |
+|  **cd_frete** |  Código do frete |
+|  _cd_cliente_ |  Código do frete |
+|  _cd_caminhoneiro_ |  Código do frete |
 |  horario_frete |  Horário que o frete estará disponível |
 |  endereco |  Célula de conteúdo |
 |  bairro |  Célula de conteúdo |
@@ -65,9 +65,10 @@
 
 | Atributos  |  Descrição  |
 | ------------------- | ------------------- |
-|  cd_pagamento |  Célula de conteúdo |
-|  cd_ usuario |  Célula de conteúdo |
-|  cd_frete |  Célula de conteúdo |
+|  **cd_pagamento** |  Célula de conteúdo |
+|  _cd_cliente_ |  Célula de conteúdo |
+|  _cd_caminhoneiro_ |  Célula de conteúdo |
+|  _cd_frete_ |  Célula de conteúdo |
 |  valor |  Célula de conteúdo |
 |  dt_pagamento |  Célula de conteúdo |
 
@@ -76,8 +77,8 @@
 
 | Atributos  |  Descrição  |
 | ------------------- | ------------------- |
-|  cd_ocorrencia |  Célula de conteúdo |
-|  cd_usuario |  Célula de conteúdo |
+|  **cd_ocorrencia** |  Célula de conteúdo |
+|  _cd_usuario_ |  Célula de conteúdo |
 |  descricao |  Célula de conteúdo |
 |  telefone |  Célula de conteúdo |
 
@@ -86,8 +87,9 @@
 
 | Atributos  |  Descrição  |
 | ------------------- | ------------------- |
-|  cd_avaliacao |  Célula de conteúdo |
-|  cd_cliente |  Célula de conteúdo |
+|  **cd_avaliacao** |  Célula de conteúdo |
+|  _cd_cliente_ |  Célula de conteúdo |
+|  _cd_caminhoneiro_ |  Célula de conteúdo |
 |  num_estrelas |  Célula de conteúdo |
 |  descricao |  Célula de conteúdo |
 
