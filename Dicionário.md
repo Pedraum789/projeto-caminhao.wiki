@@ -33,6 +33,7 @@
 | Atributos  |  Descrição  |
 | ------------------- | ------------------- |
 |  cd_caminhao|  Código ID do caminhão |
+|  cd_caminhoneiro |  Código ID do caminhoneiro |
 |  placa_caminhao|  Placa do caminhão |
 |  cat_caminhao|  Categoria do caminhão |
 |  cor_caminhao |  Cor do caminhão|
@@ -49,6 +50,7 @@
 | ------------------- | ------------------- |
 |  cd_frete |  Código do frete |
 |  cd_cliente |  Código do frete |
+|  **_cd_caminhoneiro_** |  Código do frete |
 |  horario_frete |  Horário que o frete estará disponível |
 |  endereco |  Célula de conteúdo |
 |  bairro |  Célula de conteúdo |
