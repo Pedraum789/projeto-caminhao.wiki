@@ -77,7 +77,7 @@
 | ------------------- | ------------------- |
 |  **cd_ocorrencia** |  Célula de conteúdo |
 |  _cd_usuario_ |  Célula de conteúdo |
-|  __cd_frete__ |  Código do frete |
+|  _cd_frete_ |  Código do frete |
 |  descricao |  Célula de conteúdo |
 |  telefone |  Célula de conteúdo |
 
