@@ -46,41 +46,40 @@
 | Atributos  |  Descrição  |
 | ------------------- | ------------------- |
 |  **cd_frete** |  Código do frete |
-|  _cd_cliente_ |  Código do frete |
-|  _cd_caminhoneiro_ |  Código do frete |
+|  _cd_cliente_ |  Código do cliente |
+|  _cd_caminhoneiro_ |  Código do caminhoneiro |
 |  horario_frete |  Horário que o frete estará disponível |
-|  endereco |  Célula de conteúdo |
-|  bairro |  Célula de conteúdo |
-|  referencia |  Célula de conteúdo |
-|  dt_entrega |  Célula de conteúdo |
-|  dt_cadastro |  Célula de conteúdo |
-|  valor |  Célula de conteúdo |
+|  endereco |  Endereco do frete |
+|  bairro |  Bairro do frete |
+|  referencia |  Caso haja referencia |
+|  dt_entrega |  Data que deve ser entregue o frete |
+|  dt_cadastro |  Data do cadastro |
+|  valor |  Valor do frete |
 
 ## Classe Histórico de pagamento
 
 | Atributos  |  Descrição  |
 | ------------------- | ------------------- |
-|  **cd_pagamento** |  Célula de conteúdo |
-|  _cd_frete_ |  Célula de conteúdo |
-|  dt_pagamento |  Célula de conteúdo |
+|  **cd_pagamento** |  Código do pagamento |
+|  _cd_frete_ |  Código do frete |
+|  dt_pagamento |  Data do pagamento |
 
 ## Classe Ocorrências
 
 | Atributos  |  Descrição  |
 | ------------------- | ------------------- |
-|  **cd_ocorrencia** |  Célula de conteúdo |
+|  **cd_ocorrencia** |  Código da ocorrencia |
 |  _cd_frete_ |  Código do frete |
-|  tipo_usuario |  Código do frete |
-|  descricao |  Célula de conteúdo |
-|  telefone |  Célula de conteúdo |
+|  tipo_usuario |  Tipo do usuario (caminhoneiro ou cliente) |
+|  descricao |  Descrição da ocorrencia |
 
 ## Classe Avaliações do serviço
 
 | Atributos  |  Descrição  |
 | ------------------- | ------------------- |
-|  **cd_avaliacao** |  Célula de conteúdo |
+|  **cd_avaliacao** |  Código da avaliacao |
 |  _cd_frete_ |  Código do frete |
-|  tipo_usuario |  Código do frete |
-|  num_estrelas |  Célula de conteúdo |
-|  descricao |  Célula de conteúdo |
+|  tipo_usuario |  Tipo do usuario (caminhoneiro ou cliente) |
+|  num_estrelas |  Numero de estrelas da avaliacao |
+|  feedback |  FeedBack da avaliacao (breve descricao) |
 
