@@ -1,4 +1,5 @@
 ## Classe Cliente
+### Informações dos clientes
 
 | Atributos  |  Descrição  |
 | ------------------- | ------------------- |
@@ -13,6 +14,7 @@
 |  dt_cadastro |  Data do cadastro do cliente |
 
 ## Classe Caminhoneiro
+### Informações dos caminhoneiros
 
 | Atributos  |  Descrição  |
 | ------------------- | ------------------- |
@@ -28,6 +30,7 @@
 |  dt_cadastro |  Data do cadastro do caminhoneiro|
 
 ## Classe Caminhão
+### Informaçòes necessarias sobre o caminhão
 
 | Atributos  |  Descrição  |
 | ------------------- | ------------------- |
@@ -36,12 +39,13 @@
 |  placa_caminhao|  Placa do caminhão |
 |  cat_caminhao|  Categoria do caminhão |
 |  cor_caminhao |  Cor do caminhão|
-|  eix_caminhao |  Numero de eixos do caminhão |
+|  eix_caminhao |  Número de eixos do caminhão |
 |  mod_caminhao |  Tipo do módulo do caminhão|
 |  vol_caminhao |  Volume máximo (m³) do caminhão |
 |  cap_caminhao |  Capacidade máxima (t) do caminhão|
 
 ## Classe Frete
+### Informações necessárias para cadastrar um frete
 
 | Atributos  |  Descrição  |
 | ------------------- | ------------------- |
@@ -49,7 +53,7 @@
 |  _cd_cliente_ |  Código do cliente |
 |  _cd_caminhoneiro_ |  Código do caminhoneiro |
 |  horario_frete |  Horário que o frete estará disponível |
-|  endereco |  Endereco do frete |
+|  endereco |  Endereço do frete |
 |  bairro |  Bairro do frete |
 |  referencia |  Caso haja referencia |
 |  dt_entrega |  Data que deve ser entregue o frete |
@@ -57,6 +61,7 @@
 |  valor |  Valor do frete |
 
 ## Classe Histórico de pagamento
+### Registro dos pagamentos para termos controle dos fretes
 
 | Atributos  |  Descrição  |
 | ------------------- | ------------------- |
@@ -65,21 +70,23 @@
 |  dt_pagamento |  Data do pagamento |
 
 ## Classe Ocorrências
+### Registro de ocorrências
 
 | Atributos  |  Descrição  |
 | ------------------- | ------------------- |
-|  **cd_ocorrencia** |  Código da ocorrencia |
+|  **cd_ocorrencia** |  Código da ocorrência |
 |  _cd_frete_ |  Código do frete |
-|  tipo_usuario |  Tipo do usuario (caminhoneiro ou cliente) |
-|  descricao |  Descrição da ocorrencia |
+|  tipo_usuario |  Tipo do usuário (caminhoneiro ou cliente) |
+|  descricao |  Descrição da ocorrência |
 
 ## Classe Avaliações do serviço
+### O usuário pode avaliar o serviço (caminhoneiro ou cliente)
 
 | Atributos  |  Descrição  |
 | ------------------- | ------------------- |
-|  **cd_avaliacao** |  Código da avaliacao |
+|  **cd_avaliacao** |  Código da avaliação |
 |  _cd_frete_ |  Código do frete |
-|  tipo_usuario |  Tipo do usuario (caminhoneiro ou cliente) |
-|  num_estrelas |  Numero de estrelas da avaliacao |
-|  feedback |  FeedBack da avaliacao (breve descricao) |
+|  tipo_usuario |  Tipo do usuário (caminhoneiro ou cliente) |
+|  num_estrelas |  Número de estrelas da avaliação |
+|  feedback |  FeedBack da avaliação (breve descrição) |
 
