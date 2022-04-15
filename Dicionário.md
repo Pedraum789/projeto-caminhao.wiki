@@ -30,7 +30,7 @@
 |  dt_cadastro |  Data do cadastro do caminhoneiro|
 
 ## Classe Caminhão
-### Informaçòes necessarias sobre o caminhão
+### Informações necessarias sobre o caminhão
 
 | Atributos  |  Descrição  |
 | ------------------- | ------------------- |
