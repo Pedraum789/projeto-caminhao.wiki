@@ -30,7 +30,7 @@
 | ------------------- | ------------------- |
 | 1- Cliente solicita o cadastro do frete | 2- Plataforma mostra a tela de cadastro |
 | 3- Cliente cadastra informações incorretas  | 4- Plataforma verifica se informações retornando um erro com especificações |
-| 5- Cliente pode ajustar as informações na hora ou recadastrar o frete | 6- Plataforma Faz a verificação dos dados novamente |
+| 5- Cliente pode ajustar as informações na hora ou recadastrar o frete | 6- Plataforma faz a verificação dos dados novamente |
 
  **OBS**: O erro que irá aparecer para o **cliente** depende do campo do cadastro, pode ocorrer para:
 * Endereço da localização e de entrega da mercadoria
