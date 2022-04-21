@@ -16,6 +16,11 @@
 * [Casos de Uso][casosdeuso]
 * [Dicionário][dicionario]
 
+## **Especificações de uso**
+* [Especificação de Uso | Cadastro do Frete][especificacaocadastrofrete]
+* [--------------------][casosdeuso]
+* [--------------------][casosdeuso]
+
 [home]: https://github.com/Pedraum789/projeto-caminhao/wiki
 [entendendoonegocio]: https://github.com/Pedraum789/projeto-caminhao/wiki/Entendendo-o-cen%C3%A1rio-de-neg%C3%B3cio
 [diagramadonegocio]: https://github.com/Pedraum789/projeto-caminhao/wiki/Diagrama-do-neg%C3%B3cio
@@ -29,6 +34,7 @@
 [painelcliente]: https://github.com/Pedraum789/projeto-caminhao/wiki/Painel-do-Cliente
 [casosdeuso]: https://github.com/Pedraum789/projeto-caminhao/wiki/Casos-de-Uso
 [dicionario]: https://github.com/Pedraum789/projeto-caminhao/wiki/Dicion%C3%A1rio
+[especificacaocadastrofrete]: https://github.com/Pedraum789/projeto-caminhao/wiki/Especifica%C3%A7%C3%A3o-de-Uso-%7C-Cadastro-do-Frete
 
 
 
