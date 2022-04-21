@@ -1,6 +1,7 @@
-Nome: Pedro Henrique Guilherme Sanchez
-R.A: 22120069-4
+### Nome: Pedro Henrique Guilherme Sanchez
+### R.A: 22120069-4
 
+***
 
 |  |  Cadastro do frete |
 | ------------------- | ------------------- |
@@ -10,7 +11,7 @@ R.A: 22120069-4
 | Pré-condições | O usuário já deve ter cadastro em nossa plataforma |
 | Pós-condições | Terá um frete cadastrado em nosso sistema |
 
-### Fluxo Principal
+## Fluxo Principal
 
 | Ações do Cliente | Ações do sistema |
 | ------------------- | ------------------- |
@@ -21,3 +22,18 @@ R.A: 22120069-4
 | 9- Cliente cadastra o preço do frete | 10- Plataforma cadastra o valor |
 | 11- Cliente confirma as informações cadastradas | 12- Plataforma indica se o frete foi registrado com uma página |
 | 12- Cliente confirma o que foi indicado para a plataforma | 13- Plataforma envia o cadastro do frete para a tela de escolha dos fretes para os caminhoneiros |
+
+
+## Fluxo Alternativo (Erro no cadastro)
+
+| Ações do Cliente | Ações do sistema |
+| ------------------- | ------------------- |
+| 1- Cliente solicita o cadastro do frete | 2- Plataforma mostra a tela de cadastro |
+| 3- Cliente cadastra informações incorretas  | 4- Plataforma verifica se informações retornando um erro com especificações |
+| 5- Cliente pode ajustar as informações na hora ou recadastrar o frete | 6- Plataforma Faz a verificação dos dados novamente |
+
+ **OBS**: O erro que irá aparecer para o **cliente** depende do campo do cadastro, pode ocorrer para:
+* Endereço da localização e de entrega da mercadoria
+* Mercadoria (Tipo do produto, volume, peso)
+* Prazo de entrega
+* Preço do frete
