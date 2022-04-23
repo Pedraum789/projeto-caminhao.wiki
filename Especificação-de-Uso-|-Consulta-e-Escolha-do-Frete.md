@@ -34,12 +34,12 @@ Caso o módulo do veículo seja diferente do solicitado pelo cliente. Exemplo: O
 | -  | 7- Retorna a tela dos fretes disponíveis para selecionar outro serviço a ser realizado. | - |
 
 ### Fluxo Alternativo
-Caso o cliente recuse o veículo cadastrado pelo caminhoneiro, ou recuse o perfil do caminhoneiro que aceitou realizar o frete.
+Caso o cliente cancele frete ou recuse o veículo cadastrado pelo caminhoneiro, ou recuse o perfil do caminhoneiro que aceitou realizar o frete.
 
 |   Cliente   |  Caminhoneiro  |    Plataforma    |
 | :---         |     :---      |          :--- |
 | - |1- Realiza a consulta dos fretes cadastrados em "Fretes Disponíveis".|2- Disponibiliza, em uma tela, os fretes cadastrados pelos Clientes. |
 | - | 3- Seleciona o frete desejado | 4- Disponibiliza mais informações do frete|
 | - |5- Confirma a escolha do frete e seleciona o veículo que irá utilizar para realizar o frete| 6- Valida informações do veículo e notifica o cliente com informações do caminhoneiro, e do veículo, que irá realizar o frete  |
-|7- Recebe a notificação e recusa o veículo ou o caminhoneiro por critérios próprios. | - | 8- Notifica o caminhoneiro sobre a decisão do cliente e solicita ao caminhoneiro que selecione outro frete disponível.|
+|7- Recebe a notificação e cancela o frete ou recusa o veículo ou o caminhoneiro por critérios próprios. | - | 8- Notifica o caminhoneiro sobre a decisão do cliente e solicita ao caminhoneiro que selecione outro frete disponível.|
 | -  | 9- Recebe a notificação e retorna a tela dos fretes disponíveis para selecionar outro serviço a ser realizado.  | - |
