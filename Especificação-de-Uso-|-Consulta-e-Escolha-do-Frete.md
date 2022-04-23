@@ -7,7 +7,6 @@
 | ------------------- | ------------------- |
 | Caso de Uso | Realizar a consulta dos fretes e selecionar o frete a ser realizado|
 | Sumário | O caminhoneiro realiza a consulta dos fretes cadastrados em nossa plataforma e seleciona um, ou mais, para realizar o transporte |
-| Atores | Primário: Caminhoneiro
-Secundário: Cliente e Plataforma |
+| Atores | Primário: Caminhoneiro <br/> Secundário: Cliente e Plataforma |
 | Pré-condições | O usuário já deve ter cadastro em nossa plataforma |
 | Pós-condições | Terá um frete cadastrado em nosso sistema |
