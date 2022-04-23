@@ -17,6 +17,7 @@
 | :---         |     :---      |          :--- |
 |             |1- Realiza a consulta dos fretes cadastrados em "Fretes Disponíveis".|2- Disponibiliza, em uma tela, os fretes cadastrados pelos Clientes. |
 | | 3- Seleciona o frete desejado | 4- Disponibiliza mais informações do frete|
+| | | |
 
 ### Fluxo Alternativo
 
