@@ -34,7 +34,7 @@ Caso o módulo do veículo seja diferente do solicitado pelo cliente. Exemplo: O
 | -  | 7- Retorna a tela dos fretes disponíveis para selecionar outro serviço a ser realizado. | - |
 
 ### Fluxo Alternativo
-Caso o cliente cancele frete ou recuse o veículo cadastrado pelo caminhoneiro, ou recuse o perfil do caminhoneiro que aceitou realizar o frete.
+Caso o cliente cancele o frete ou recuse o veículo cadastrado pelo caminhoneiro, ou recuse o perfil do caminhoneiro que aceitou realizar o frete.
 
 |   Cliente   |  Caminhoneiro  |    Plataforma    |
 | :---         |     :---      |          :--- |
