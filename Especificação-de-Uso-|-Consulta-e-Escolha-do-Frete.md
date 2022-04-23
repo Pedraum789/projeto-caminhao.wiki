@@ -5,8 +5,8 @@
 
 |  |  Cadastro do frete |
 | ------------------- | ------------------- |
-| Caso de Uso | Realizar a consulta dos fretes e selecionar o frete a ser realizado|
-| Sumário | O caminhoneiro realiza a consulta dos fretes cadastrados em nossa plataforma e seleciona um, ou mais, para realizar o transporte |
+| Caso de Uso | Realizar a consulta dos fretes e selecionar o frete a ser realizado.|
+| Sumário | O caminhoneiro realiza a consulta dos fretes cadastrados em nossa plataforma e seleciona um, ou mais, para realizar o transporte. |
 | Atores | Primário: Caminhoneiro <br/> Secundário: Cliente e Plataforma |
-| Pré-condições | O caminhoneiro deve possuir cadastro em nossa plataforma e possuir pelo menos um veículo relacionado a ele cadastrado em nossa plataforma |
-| Pós-condições | Terá um frete cadastrado em nosso sistema |
+| Pré-condições | O caminhoneiro deve possuir cadastro em nossa plataforma e possuir pelo menos um veículo relacionado a ele cadastrado em nossa plataforma. |
+| Pós-condições | O caminhoneiro será notificado e o frete adicionado ao painel "Fretes Agendados" para ser acessado pelo caminhoneiro por meio da nossa plataforma. |
