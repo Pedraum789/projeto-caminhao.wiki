@@ -19,6 +19,8 @@
 | - | 3- Seleciona o frete desejado | 4- Disponibiliza mais informações do frete|
 | - |5- Confirma a escolha do frete e seleciona o veículo que irá utilizar para realizar o frete| 6- Valida informações do veículo e notifica o cliente com informações do caminhoneiro, e do veículo, que irá realizar o frete  |
 |7- Recebe a notificação e confirma se o caminhoneiro pode realizar o serviço | - |  - |
+|8- Cliente realiza o pagamento do frete, conforme cadastrado. | - | 9- Recebe o pagamento do frete e separa a parte do caminhoneiro. |
+|Cliente | Caminhao| Plataforma |
 |Cliente | Caminhao| Plataforma |
 |Cliente | Caminhao| Plataforma |
 
