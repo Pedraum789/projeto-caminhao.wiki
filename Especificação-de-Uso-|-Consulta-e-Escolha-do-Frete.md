@@ -1,2 +1,12 @@
 ### Nome: Pedro Henrique Braga
 ### R.A: 22.120.064-5
+
+***
+
+|  |  Cadastro do frete |
+| ------------------- | ------------------- |
+| Caso de Uso | Realizar a consulta dos fretes e selecionar o frete a ser realizado|
+| Sumário | O caminhoneiro realiza a consulta dos fretes cadastrados em nossa plataforma e seleciona um, ou mais, para realizar o transporte |
+| Atores | Cliente e Plataforma |
+| Pré-condições | O usuário já deve ter cadastro em nossa plataforma |
+| Pós-condições | Terá um frete cadastrado em nosso sistema |
