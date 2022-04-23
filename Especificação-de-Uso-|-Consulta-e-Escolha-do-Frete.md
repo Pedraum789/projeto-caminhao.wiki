@@ -3,7 +3,7 @@
 
 ***
 
-|  |  Cadastro do frete |
+|  |  Consulta e Escolha do Frete disponível |
 | ------------------- | ------------------- |
 | Caso de Uso | Realizar a consulta dos fretes e selecionar o frete a ser realizado.|
 | Sumário | O caminhoneiro realiza a consulta dos fretes cadastrados em nossa plataforma e seleciona um, ou mais, para realizar o transporte. |
