@@ -10,3 +10,5 @@
 | Atores | Primário: Caminhoneiro <br/> Secundário: Cliente e Plataforma |
 | Pré-condições | O caminhoneiro deve possuir cadastro em nossa plataforma e possuir pelo menos um veículo relacionado a ele cadastrado em nossa plataforma. |
 | Pós-condições | O caminhoneiro será notificado e o frete adicionado ao painel "Fretes Agendados" para ser acessado pelo caminhoneiro por meio da nossa plataforma. |
+
+### Fluxo Principal
