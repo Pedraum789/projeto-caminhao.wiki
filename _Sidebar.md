@@ -19,7 +19,7 @@
 ## **Especificações de uso**
 * [Especificação de Uso | Cadastro do Frete][especificacaocadastrofrete]
 * [Especificação de Uso | Cadastro do caminhoneiro][especificacaocaminhoneiro]
-* [--------------------][casosdeuso]
+* [--------------------][especificacaoconsultafrete]
 
 [home]: https://github.com/Pedraum789/projeto-caminhao/wiki
 [entendendoonegocio]: https://github.com/Pedraum789/projeto-caminhao/wiki/Entendendo-o-cen%C3%A1rio-de-neg%C3%B3cio
@@ -36,7 +36,7 @@
 [dicionario]: https://github.com/Pedraum789/projeto-caminhao/wiki/Dicion%C3%A1rio
 [especificacaocadastrofrete]: https://github.com/Pedraum789/projeto-caminhao/wiki/Especifica%C3%A7%C3%A3o-de-Uso-%7C-Cadastro-do-Frete
 [especificacaocaminhoneiro]: https://github.com/Pedraum789/projeto-caminhao/wiki/Especificação-de-Uso-%7C-Cadastro-do-caminhoneiro
-
+[especificacaoconsultafrete]:https://github.com/Pedraum789/projeto-caminhao/wiki/Especifica%C3%A7%C3%A3o-de-Uso-%7C-Consulta-e-Escolha-do-Frete
 
 
 
