@@ -21,8 +21,8 @@
 |7- Recebe a notificação e confirma se o caminhoneiro pode realizar o serviço | - |  - |
 |8- Cliente realiza o pagamento do frete, conforme cadastrado. | - | 9- Recebe o pagamento do frete e separa a parte do caminhoneiro. |
 | - | - | 10- Adiciona o frete no histórico do caminhoneiro e disponibiliza em "Fretes Agendados" ao caminhoneiro|
-|Cliente | Caminhao| 11- Notifica o caminhoneiro, informando que o frete está disponível para ser realizado e pode ser acessado em "Fretes Agendados  |
-|Cliente | Caminhao| Plataforma |
+| - | - | 11- Notifica o caminhoneiro, informando que o frete está disponível para ser realizado e pode ser acessado em "Fretes Agendados  |
+
 
 ### Fluxo Alternativo
 
