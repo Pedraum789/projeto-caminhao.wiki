@@ -15,5 +15,5 @@
 
 |   Cliente   |  Caminhoneiro  |    Plataforma    |
 | :---         |     :---      |          :--- |
-| git status   | git status     | git status    |
+| aaaaaaaaaaaaaaaaaaaaaaaaa   | aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa     | gaaaaaaaaaaaaaaaaaaaaaaaaaaaaa |
 | git diff     | git diff       | git diff      |
