@@ -12,3 +12,7 @@
 | Pós-condições | O caminhoneiro será notificado e o frete adicionado ao painel "Fretes Agendados" para ser acessado pelo caminhoneiro por meio da nossa plataforma. |
 
 ### Fluxo Principal
+
+| Cliente | Caminhoneiro | Plataforma |
+| ------------------- | ------------------- |
+|| 1- Cliente solicita o cadastro do frete | 2- Plataforma mostra a tela de cadastro | 1- Cliente solicita o cadastro do frete | 2- Plataforma mostra a tela de cadastro |
