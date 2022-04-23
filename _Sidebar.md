@@ -19,7 +19,7 @@
 ## **Especificações de uso**
 * [Especificação de Uso | Cadastro do Frete][especificacaocadastrofrete]
 * [Especificação de Uso | Cadastro do caminhoneiro][especificacaocaminhoneiro]
-* [--------------------][especificacaoconsultafrete]
+* [Especificação de Uso | Consulta e Escolha do frete][especificacaoconsultafrete]
 
 [home]: https://github.com/Pedraum789/projeto-caminhao/wiki
 [entendendoonegocio]: https://github.com/Pedraum789/projeto-caminhao/wiki/Entendendo-o-cen%C3%A1rio-de-neg%C3%B3cio
