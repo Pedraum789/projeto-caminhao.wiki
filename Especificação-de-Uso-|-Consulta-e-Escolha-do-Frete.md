@@ -30,11 +30,8 @@ Caso o módulo do veículo seja diferente do solicitado pelo cliente. Exemplo: O
 | :---         |     :---      |          :--- |
 | - |1- Realiza a consulta dos fretes cadastrados em "Fretes Disponíveis".|2- Disponibiliza, em uma tela, os fretes cadastrados pelos Clientes. |
 | - | 3- Seleciona o frete desejado | 4- Disponibiliza mais informações do frete|
-| - |5- Confirma a escolha do frete e seleciona o veículo que irá utilizar para realizar o frete| 6- Valida informações do veículo e notifica o cliente com informações do caminhoneiro, e do veículo, que irá realizar o frete  |
-|Cliente | Caminhao| Plataforma |
-|Cliente | Caminhao| Plataforma |
-|Cliente | Caminhao| Plataforma |
-|Cliente | Caminhao| Plataforma |
+| - |5- Confirma a escolha do frete e seleciona o veículo que irá utilizar para realizar o frete| 6- Valida informações do veículo e notifica o caminhoneiro que o veículo não se enquadra no tipo de veículo solicitado pelo cliente, solicitando que o caminhoneiro selecione outro frete disponível. |
+| -  | Retona a tela dos fretes disponíveis para selecionar outro serviço a ser realizado. | - |
 
 ### Fluxo Alternativo
 
