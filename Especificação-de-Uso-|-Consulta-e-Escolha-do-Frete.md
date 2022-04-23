@@ -15,7 +15,7 @@
 
 |   Cliente   |  Caminhoneiro  |    Plataforma    |
 | :---         |     :---      |          :--- |
-| aaaaaaaaaaaaaaaaaaaaaaaaa   | aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa     | gaaaaaaaaaaaaaaaaaaaaaaaaaaaaa |
+|             |1- Realiza a consulta dos fretes cadastrados em "Fretes Disponíveis".|2- Disponibiliza, em uma tela, os fretes cadastrados pelos Clientes |
 | git diff     | git diff       | git diff      |
 
 ### Fluxo Alternativo
