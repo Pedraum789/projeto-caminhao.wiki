@@ -17,3 +17,17 @@
 | :---         |     :---      |          :--- |
 | aaaaaaaaaaaaaaaaaaaaaaaaa   | aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa     | gaaaaaaaaaaaaaaaaaaaaaaaaaaaaa |
 | git diff     | git diff       | git diff      |
+
+### Fluxo Alternativo
+
+|   Cliente   |  Caminhoneiro  |    Plataforma    |
+| :---         |     :---      |          :--- |
+| aaaaaaaaaaaaaaaaaaaaaaaaa   | aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa     | gaaaaaaaaaaaaaaaaaaaaaaaaaaaaa |
+| git diff     | git diff       | git diff      |
+
+### Fluxo Alternativo
+
+|   Cliente   |  Caminhoneiro  |    Plataforma    |
+| :---         |     :---      |          :--- |
+| aaaaaaaaaaaaaaaaaaaaaaaaa   | aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa     | gaaaaaaaaaaaaaaaaaaaaaaaaaaaaa |
+| git diff     | git diff       | git diff      |
