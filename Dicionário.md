@@ -1,3 +1,8 @@
+## Diagrama de Classes de Domínio
+
+![ProjetoBD](https://user-images.githubusercontent.com/73506802/167036451-854a9aad-addf-4c03-a71f-4cb3d8f41065.jpg)
+
+
 ## Classe Cliente
 ### Informações dos clientes
 
