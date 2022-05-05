@@ -14,7 +14,7 @@
 
 ## **Diagramas**
 * [Casos de Uso][casosdeuso]
-* [Dicionário][dicionario]
+* [Diagrama de Classes de Domínio e Dicionário][dicionario]
 
 ## **Especificações de uso**
 * [Especificação de Uso | Cadastro do Frete][especificacaocadastrofrete]
