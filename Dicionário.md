@@ -1,6 +1,6 @@
 ## Diagrama de Classes de Domínio
 
-![image](https://user-images.githubusercontent.com/73506802/167036526-62834a48-9448-433d-a3d8-b8d2e8f8cb8f.png)
+![image](![image](https://user-images.githubusercontent.com/101369072/169671870-e7027720-35ff-41d8-beef-996e0b3e686b.png))
 
 ## Classe Cliente
 ### Informações dos clientes
