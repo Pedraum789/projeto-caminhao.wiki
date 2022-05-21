@@ -28,7 +28,7 @@ Caso algo ocorra com o caminhoneiro e ele não carregou a carga, porém mesmo as
 |   Cliente   |  Caminhoneiro  |    Plataforma    |
 | :---         |     :---      |          :--- |
 | - |1- Caminhoneiro confirma o carregamento do caminhão.|2- Envia e-mail de confirmação do csrregamento ao cliente. |
-| 3- Cliente recusa que carga tenha sido carregada | 4- Caminhoneiro fica impossibilitado de continuar viagem | 6- Suporte da plataforma é acionado |
+| 3- Cliente recusa que carga tenha sido carregada | 4- Caminhoneiro fica impossibilitado de continuar viagem | 5- Suporte da plataforma é acionado |
 
 
 ### Fluxo Alternativo
