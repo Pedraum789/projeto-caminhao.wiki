@@ -38,7 +38,7 @@
 [especificacaocadastrofrete]: https://github.com/Pedraum789/projeto-caminhao/wiki/Especifica%C3%A7%C3%A3o-de-Uso-%7C-Cadastro-do-Frete
 [especificacaocaminhoneiro]: https://github.com/Pedraum789/projeto-caminhao/wiki/Especificação-de-Uso-%7C-Cadastro-do-caminhoneiro
 [especificacaoconsultafrete]:https://github.com/Pedraum789/projeto-caminhao/wiki/Especifica%C3%A7%C3%A3o-de-Uso-%7C-Consulta-e-Escolha-do-Frete
-[teste]: https://github.com/Pedraum789/projeto-caminhao/wiki/teste
+[teste]: https://github.com/Pedraum789/projeto-caminhao/wiki/Confirmação-e-acompanhamento-do-frete
 
 
 
