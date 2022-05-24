@@ -16,6 +16,7 @@
 * [Casos de Uso][casosdeuso]
 * [Diagrama de Classes de Domínio e Dicionário][dicionario]
 * [Escolha do frete pelo caminhoneiro][diagramaescolhafrete]
+* [Acompanhamento do frete][Acompanhamento]
 
 ## **Especificações de uso**
 * [Especificação de Uso | Cadastro do Frete][especificacaocadastrofrete]
@@ -41,7 +42,7 @@
 [especificacaoconsultafrete]:https://github.com/Pedraum789/projeto-caminhao/wiki/Especifica%C3%A7%C3%A3o-de-Uso-%7C-Consulta-e-Escolha-do-Frete
 [diagramaescolhafrete]:https://github.com/Pedraum789/projeto-caminhao/wiki/Consulta-e-Escolha-do-Frete
 [teste]: https://github.com/Pedraum789/projeto-caminhao/wiki/Confirmação-e-acompanhamento-do-frete
-
+[Acompanhamento]: https://github.com/Pedraum789/projeto-caminhao/wiki/Acompanhamento-do-frete-cliente%5Ccaminhoneiro
 
 
 
