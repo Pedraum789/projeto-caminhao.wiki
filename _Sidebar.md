@@ -24,6 +24,9 @@
 * [Especificação de Uso | Consulta e Escolha do frete][especificacaoconsultafrete]
 * [Especificação de Uso | Acompanhamento do carga][teste]
 
+## **Sequência dos Casos de Uso**
+* [Sequência | Cadastro Frete][sequenciacadastrofrete]
+
 [home]: https://github.com/Pedraum789/projeto-caminhao/wiki
 [entendendoonegocio]: https://github.com/Pedraum789/projeto-caminhao/wiki/Entendendo-o-cen%C3%A1rio-de-neg%C3%B3cio
 [diagramadonegocio]: https://github.com/Pedraum789/projeto-caminhao/wiki/Diagrama-do-neg%C3%B3cio
@@ -43,6 +46,7 @@
 [diagramaescolhafrete]:https://github.com/Pedraum789/projeto-caminhao/wiki/Consulta-e-Escolha-do-Frete
 [teste]: https://github.com/Pedraum789/projeto-caminhao/wiki/Confirmação-e-acompanhamento-do-frete
 [Acompanhamento]: https://github.com/Pedraum789/projeto-caminhao/wiki/Acompanhamento-do-frete-cliente%5Ccaminhoneiro
+[sequenciacadastrofrete]: https://github.com/Pedraum789/projeto-caminhao/wiki/Sequ%C3%AAncia-do-Caso-de-Uso-%7C-Cadastro-do-Frete
 
 
 
