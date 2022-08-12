@@ -1,3 +1,4 @@
 ## Casos de Uso
 
-![image](https://user-images.githubusercontent.com/73506802/162337438-b78198c7-2981-472f-b686-bcd50a979d76.png)
+![Diagrama sem nome drawio](https://user-images.githubusercontent.com/91508134/184339845-5a930eac-a2a4-4c41-841f-03ec5adc0321.png)
+
