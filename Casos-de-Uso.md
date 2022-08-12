@@ -5,7 +5,7 @@
 | Atores do Sistema                                                                                             |
 | --------------------------------------------------------------------------------------------------------------|
 | 1. Cliente: Usuário que usará o sistema para cadastrar o frete e fazer a requisição de uma entrega            |  
-| 2. Caimnhoreiro: Usuários que cadastram o caminhão e relializam a entrega dos pedidos                         |  
+| 2. Caminhoneiro: Usuários que cadastram o caminhão e relializam a entrega dos pedidos                         |  
   
 
 
