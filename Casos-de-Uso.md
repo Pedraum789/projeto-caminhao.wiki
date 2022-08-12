@@ -2,10 +2,10 @@
 
 ![Diagrama sem nome drawio](https://user-images.githubusercontent.com/91508134/184339845-5a930eac-a2a4-4c41-841f-03ec5adc0321.png)
 
-| Atores do Sistema                                                                                             |
-| --------------------------------------------------------------------------------------------------------------|
-| 1. Cliente: Usuário que usará o sistema para cadastrar o frete e fazer a requisição de uma entrega            |  
-| 2. Caminhoneiro: Usuários que cadastram o caminhão e relializam a entrega dos pedidos                         |  
+| Atores do Sistema                                                                                              |
+| -------------------------------------------------------------------------------------------------------------- |
+| 1. Cliente: Usuário que usará o sistema para cadastrar o frete e fazer a requisição de uma entrega.            |  
+| 2. Caminhoneiro: Usuários que cadastram o caminhão e relializam a entrega dos pedidos.                         |  
   
 
 
