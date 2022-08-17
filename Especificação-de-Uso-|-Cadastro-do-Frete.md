@@ -17,11 +17,8 @@
 | ------------------- | ------------------- |
 | 1- Cliente solicita o cadastro do frete | 2- Plataforma mostra a tela de cadastro |
 | 3- Cliente cadastra o endereço da localização e de entrega da mercadoria  | 4- Plataforma verifica se o endereço está correto |
-| 5- Cliente cadastra a mercadoria (Tipo do produto, volume, peso) | 6- Plataforma verifica se a mercadoria se enquandra com as políticas |
-| 7- Cliente cadastra o prazo de entrega | 8- Plataforma verifica se é possível entregar no prazo |
-| 9- Cliente cadastra o preço do frete | 10- Plataforma cadastra o valor |
-| 11- Cliente confirma as informações cadastradas | 12- Plataforma indica se o frete foi registrado com uma página |
-| 12- Cliente confirma o que foi indicado para a plataforma | 13- Plataforma envia o cadastro do frete para a tela de escolha dos fretes para os caminhoneiros |
+| 5- Cliente cadastra a mercadoria (Tipo do produto, volume, peso) | 6- Plataforma verifica se o tipo dos dados estão corretos |
+| 7 - Cliente confirma as informações cadastradas | 8 - Plataforma confirma o registro do frete e avisa o envio para análise. |
 
 
 ## Fluxo Alternativo (Erro no cadastro)
