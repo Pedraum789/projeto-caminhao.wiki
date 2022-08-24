@@ -14,26 +14,26 @@
 ### Fluxo Principal
 | Caminhoneiro | Plataforma |
 | ------------------- | ------------------- |
-| 1 - Recebe a notificação do pedido, com todas as informações necessárias, do cliente e confirma disponibilidade | 2 - Plataforma processa confirmação.|
+| 1 - Recebe a notificação do pedido, com todas as informações necessárias, do cliente e confirma disponibilidade | 2 - Plataforma processa confirmação 
+e analisa os pedidos em andamento do caminhoneiro.|
 | 3 - Seleciona o veículo que será utilizado para a realização da entrega do pedido. |  4 - Plataforma válida o veículo e notifica cliente com as informações do caminhoneiro e o veículo que será utilizado para realizar a entrega do pedido. |
 
 
 ### Fluxo Alternativo
-Caso o módulo do veículo seja diferente do solicitado pelo cliente. Exemplo: O Cliente solicita um veículo com carroceria aberta e o caminhoneiro seleciona que irá realizar o frete com um caminhão tanque.
-|   Cliente   |  Caminhoneiro  |    Plataforma    |
-| :---         |     :---      |          :--- |
-| - |1- Realiza a consulta dos fretes cadastrados em "Fretes Disponíveis".|2- Disponibiliza, em uma tela, os fretes cadastrados pelos Clientes. |
-| - | 3- Seleciona o frete desejado | 4- Disponibiliza mais informações do frete|
-| - |5- Confirma a escolha do frete e seleciona o veículo que irá utilizar para realizar o frete| 6- Valida informações do veículo e notifica o caminhoneiro que o veículo não se enquadra no tipo de veículo solicitado pelo cliente, solicitando que o caminhoneiro selecione outro frete disponível. |
-| -  | 7- Retorna a tela dos fretes disponíveis para selecionar outro serviço a ser realizado. | - |
+Caso o caminhoneiro possua uma entrega que possa interferir no pedido que está sendo confirmado, uma mensagem de erro deverá aparecer.
 
-### Fluxo Alternativo
-Caso o cliente cancele o frete ou recuse o veículo cadastrado pelo caminhoneiro, ou recuse o perfil do caminhoneiro que aceitou realizar o frete.
+| Caminhoneiro | Plataforma |
+| ------------------- | ------------------- |
+| 1 - Recebe a notificação do pedido, com todas as informações necessárias, do cliente e confirma disponibilidade | 2 - Plataforma processa confirmação, mas encontra uma possível interferência do pedido atual com um pedido já em andamento e envia uma mensagem de erro.|
+| 3 - Cliente recebe uma mensagem de erro e é incapaz de aceitar o pedido |  4 - Plataforma envia a solicitação para outro caminhoneiro |
 
-|   Cliente   |  Caminhoneiro  |    Plataforma    |
-| :---         |     :---      |          :--- |
-| - |1- Realiza a consulta dos fretes cadastrados em "Fretes Disponíveis".|2- Disponibiliza, em uma tela, os fretes cadastrados pelos Clientes. |
-| - | 3- Seleciona o frete desejado | 4- Disponibiliza mais informações do frete|
-| - |5- Confirma a escolha do frete e seleciona o veículo que irá utilizar para realizar o frete| 6- Valida informações do veículo e notifica o cliente com informações do caminhoneiro, e do veículo, que irá realizar o frete  |
-|7- Recebe a notificação e cancela o frete ou recusa o veículo ou o caminhoneiro por critérios próprios. | - | 8- Notifica o caminhoneiro sobre a decisão do cliente e solicita ao caminhoneiro que selecione outro frete disponível.|
-| -  | 9- Recebe a notificação e retorna a tela dos fretes disponíveis para selecionar outro serviço a ser realizado.  | - |
+### Fluxo de Exceção
+Caso ocorra um problema de conexão ou de algum outro tipo de erro que interfira na confirmação do pedido, uma mensagem de erro deverá aparecer. Se o problema for rapidamente resolvido, ela processa de novo a solicitação.
+
+| Caminhoneiro | Plataforma |
+| ------------------- | ------------------- |
+| 1 - Recebe a notificação do pedido, com todas as informações necessárias, do cliente e confirma disponibilidade | 2 - Plataforma processa confirmação, mas ocorre uma interferência na conexão ou outro erro. Uma mensagem de erro é enviada. |
+| 3 - Cliente recebe uma mensagem de erro e é incapaz de aceitar o pedido |  4 - Plataforma tenta resolver o problema e reenvia de novo a solicitação. |
+| 5 - Cliente recebe novamente a notificação do pedido e confirma disponibilidade |  6 - Plataforma processa confirmação e analisa os pedidos em andamento do caminhoneiro.|
+| 7 - Seleciona o veículo que será utilizado para a realização da entrega do pedido. |  8 - Plataforma válida o veículo e notifica cliente com as informações do caminhoneiro e o veículo que será utilizado para realizar a entrega do pedido. |
+
