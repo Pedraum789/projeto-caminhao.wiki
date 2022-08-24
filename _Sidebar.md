@@ -19,8 +19,9 @@
 * [Acompanhamento do frete][Acompanhamento]
 
 ## **Especificações de uso**
-* [Especificação de Uso | Cadastro do Pedido][especificacaocadastrofrete]
+* [Especificação de Uso | Cadastro do cliente][especificacaocadastrocliente]
 * [Especificação de Uso | Cadastro do caminhoneiro][especificacaocaminhoneiro]
+* [Especificação de Uso | Cadastro do Pedido][especificacaocadastrofrete]
 * [Especificação de Uso | Consulta e Escolha do frete][especificacaoconsultafrete]
 * [Especificação de Uso | Acompanhamento do carga][teste]
 
@@ -51,6 +52,7 @@
 [Acompanhamento]: https://github.com/Pedraum789/projeto-caminhao/wiki/Acompanhamento-do-frete-cliente%5Ccaminhoneiro
 [sequenciacadastrofrete]: https://github.com/Pedraum789/projeto-caminhao/wiki/Sequ%C3%AAncia-do-Caso-de-Uso-%7C-Cadastro-do-Frete
 [diagramaclasses]: https://github.com/Pedraum789/projeto-caminhao/wiki/Diagrama-de-Classes
+[especificacaocadastrocliente]: https://github.com/Pedraum789/projeto-caminhao/wiki/Especifica%C3%A7%C3%A3o-de-Uso-%7C-Cadastro-do-Cliente
 
 
 
