@@ -19,7 +19,7 @@
 * [Acompanhamento do frete][Acompanhamento]
 
 ## **Especificações de uso**
-* [Especificação de Uso | Cadastro do Frete][especificacaocadastrofrete]
+* [Especificação de Uso | Cadastro do Pedido][especificacaocadastrofrete]
 * [Especificação de Uso | Cadastro do caminhoneiro][especificacaocaminhoneiro]
 * [Especificação de Uso | Consulta e Escolha do frete][especificacaoconsultafrete]
 * [Especificação de Uso | Acompanhamento do carga][teste]
