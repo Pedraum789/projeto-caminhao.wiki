@@ -1,6 +1,6 @@
 ## Casos de Uso
 
-![diagrama](https://user-images.githubusercontent.com/91508134/186533345-746b36e5-605c-4012-b44c-7aec7b5dcb1e.png)
+![diagrama drawio](https://user-images.githubusercontent.com/91508134/186535756-05ee2e8e-2e64-48e4-825f-e438fe898957.png)
 
 | Atores do Sistema                                                                                              |
 | -------------------------------------------------------------------------------------------------------------- |
