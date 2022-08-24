@@ -20,7 +20,6 @@
 | 1 - Cliente insere dados cadastrais errados | 2 - Plataforma verifica se informações retornando um erro com especificações|
 | 3 - Cliente pode ajustar as informações na hora ou recadastrar o frete | 4 - Plataforma faz a verificação dos dados novamente |
 
-OBS: O erro que irá aparecer para o cliente depende do campo do cadastro, pode ocorrer para:
-
-Telefone
-E-mail
+ **OBS**: O erro que irá aparecer para o **cliente** depende do campo do cadastro, pode ocorrer para:
+* Telefone
+* E-mail
