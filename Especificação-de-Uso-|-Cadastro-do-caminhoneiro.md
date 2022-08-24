@@ -37,3 +37,4 @@
 * CPF
 * Data de nascimento
 * Atestado de Antecedente
+* Senha
