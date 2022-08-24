@@ -31,5 +31,4 @@
 
  **OBS**: O erro que irá aparecer para o **cliente** depende do campo do cadastro, pode ocorrer para:
 * Endereço da localização e de entrega da mercadoria
-* Mercadoria (Tipo do produto, volume, peso)
 * Prazo de entrega
