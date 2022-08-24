@@ -22,7 +22,7 @@
 * [Especificação de Uso | Cadastro do cliente][especificacaocadastrocliente]
 * [Especificação de Uso | Cadastro do caminhoneiro][especificacaocaminhoneiro]
 * [Especificação de Uso | Cadastro do Pedido][especificacaocadastrofrete]
-* [Especificação de Uso | Consulta e Escolha do frete][especificacaoconsultafrete]
+* [Especificação de Uso | Escolha do Pedido][especificacaoescolhapedido]
 * [Especificação de Uso | Acompanhamento do carga][teste]
 
 ## **Sequência dos Casos de Uso**
@@ -46,7 +46,7 @@
 [dicionario]: https://github.com/Pedraum789/projeto-caminhao/wiki/Dicion%C3%A1rio
 [especificacaocadastrofrete]: https://github.com/Pedraum789/projeto-caminhao/wiki/Especifica%C3%A7%C3%A3o-de-Uso-%7C-Cadastro-do-Pedido/
 [especificacaocaminhoneiro]: https://github.com/Pedraum789/projeto-caminhao/wiki/Especificação-de-Uso-%7C-Cadastro-do-caminhoneiro
-[especificacaoconsultafrete]:https://github.com/Pedraum789/projeto-caminhao/wiki/Especifica%C3%A7%C3%A3o-de-Uso-%7C-Consulta-e-Escolha-do-Frete
+[especificacaoescolhapedido]:https://github.com/Pedraum789/projeto-caminhao/wiki/Especifica%C3%A7%C3%A3o-de-Uso-%7C-Escolha-do-Pedido
 [diagramaescolhafrete]:https://github.com/Pedraum789/projeto-caminhao/wiki/Consulta-e-Escolha-do-Frete
 [teste]: https://github.com/Pedraum789/projeto-caminhao/wiki/Confirmação-e-acompanhamento-do-frete
 [Acompanhamento]: https://github.com/Pedraum789/projeto-caminhao/wiki/Acompanhamento-do-frete-cliente%5Ccaminhoneiro
