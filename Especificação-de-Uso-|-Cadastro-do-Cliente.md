@@ -23,3 +23,4 @@
  **OBS**: O erro que irá aparecer para o **cliente** depende do campo do cadastro, pode ocorrer para:
 * Telefone
 * E-mail
+* Senha
