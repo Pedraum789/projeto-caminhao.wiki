@@ -13,7 +13,9 @@
 
 ### Fluxo Principal
 | Caminhoneiro | Plataforma |
+
 | 1 - Recebe a notificação do pedido, com todas as informações necessárias, do cliente e confirma disponibilidade | 2 - Plataforma processa confirmação.|
+
 | 3 - Seleciona o veículo que será utilizado para a realização da entrega do pedido. |  4 - Plataforma válida o veículo e notifica cliente com as informações do caminhoneiro e o veículo que será utilizado para realizar a entrega do pedido. |
 
 
