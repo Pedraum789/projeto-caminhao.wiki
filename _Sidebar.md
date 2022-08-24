@@ -42,7 +42,7 @@
 [painelcliente]: https://github.com/Pedraum789/projeto-caminhao/wiki/Painel-do-Cliente
 [casosdeuso]: https://github.com/Pedraum789/projeto-caminhao/wiki/Casos-de-Uso
 [dicionario]: https://github.com/Pedraum789/projeto-caminhao/wiki/Dicion%C3%A1rio
-[especificacaocadastrofrete]: https://github.com/Pedraum789/projeto-caminhao/wiki/Especifica%C3%A7%C3%A3o-de-Uso-%7C-Cadastro-do-Frete
+[especificacaocadastrofrete]: https://github.com/Pedraum789/projeto-caminhao/wiki/Especifica%C3%A7%C3%A3o-de-Uso-%7C-Cadastro-do-Pedido/
 [especificacaocaminhoneiro]: https://github.com/Pedraum789/projeto-caminhao/wiki/Especificação-de-Uso-%7C-Cadastro-do-caminhoneiro
 [especificacaoconsultafrete]:https://github.com/Pedraum789/projeto-caminhao/wiki/Especifica%C3%A7%C3%A3o-de-Uso-%7C-Consulta-e-Escolha-do-Frete
 [diagramaescolhafrete]:https://github.com/Pedraum789/projeto-caminhao/wiki/Consulta-e-Escolha-do-Frete
