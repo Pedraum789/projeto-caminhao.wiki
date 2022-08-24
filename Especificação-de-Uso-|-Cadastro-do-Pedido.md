@@ -7,7 +7,7 @@
 | ------------------- | ------------------- |
 | Caso de Uso | Fazer o cadastro do pedido |
 | Sumário | Cliente cadastra o pedido para caminhoneiros executarem |
-| Atores | Cliente e Plataforma |
+| Atores | Cliente |
 | Pré-condições | O usuário já deve ter cadastro em nossa plataforma |
 | Pós-condições | Terá um pedido cadastrado em nosso sistema |
 
