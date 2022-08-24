@@ -14,7 +14,7 @@
 | ----------- | ---------------------- |
 | Ator:       | Cliente / Caminhoneiro |
 | Caso de Uso:| Cadastro               | 
-| Descrição:  | O usuário realiza o cadastro das suas informações, dados do motorista e do caminhão no caso do caminhoneiro e inforamções pessoais e bancárias no caso do cliente.  |
+| Descrição:  | O usuário realiza o cadastro das suas informações, dados do motorista e do caminhão no caso do caminhoneiro e informações pessoais e bancárias no caso do cliente.  |
 
 |  | Processo 2         |
 | ----------- | ------------------ |
@@ -36,18 +36,18 @@
 
 |  | Processo 5               |
 | ----------- | ------------------------ |
-| Ator:       | Caminhoheiro             |
+| Ator:       | Caminhoneiro             |
 | Caso de Uso:| Confirmação de Retirada   | 
 | Descrição:  | O caminhoneiro efetua a confirmação do pedido e realiza a retirada do item da requisição. |
 
 |  | Processo 6               |
 | ----------- | ------------------------ |
-| Ator:       | Caminhoheiro             |
+| Ator:       | Caminhoneiro             |
 | Caso de Uso:| Entrega do frete         | 
 | Descrição:  | O caminhoneiro efetua a entrega do frete. |
 
 |  | Processo 7               |
 | ----------- | ------------------------ |
-| Ator:       | Caminhoheiro             |
+| Ator:       | Caminhoneiro             |
 | Caso de Uso:| Confirmação de entrega e Feedback         | 
 | Descrição:  | Após a entrega do frete e a confirmação que o pedido foi entregue, o cliente avalia o serviço recebido e o caminhoneiro avalia a recepção do cliente. |
