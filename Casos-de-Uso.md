@@ -19,13 +19,13 @@
 |  | Processo 2         |
 | ----------- | ------------------ |
 | Ator:       | Cliente            |
-| Caso de Uso:| Cadastro de frete  | 
+| Caso de Uso:| Cadastro do pedido  | 
 | Descrição:  | O cliente realiza o cadastro do frete, item que deseja que seja entregado em uma certa localidade. |
 
 |  | Processo 3         |
 | ----------- | --------------------------------------------- |
 | Ator:       | Cliente / Caminhoneiro                        |
-| Caso de Uso:| Consulta fretes disponíveis e escolhe o frete | 
+| Caso de Uso:| Escolha do pedido | 
 | Descrição:  | O cliente consulta os fretes disponíveis para cada caminhão e faz a escolha daquele que será mais adequado para seu pedido. |
 
 |  | Processo 4               |
@@ -37,7 +37,7 @@
 |  | Processo 5               |
 | ----------- | ------------------------ |
 | Ator:       | Caminhoheiro             |
-| Caso de Uso:| Confirmação e Retirada   | 
+| Caso de Uso:| Confirmação de Retirada   | 
 | Descrição:  | O caminhoneiro efetua a confirmação do pedido e realiza a retirada do item da requisição. |
 
 |  | Processo 6               |
