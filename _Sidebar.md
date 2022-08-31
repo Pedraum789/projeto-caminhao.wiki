@@ -26,6 +26,7 @@
 * [Especificação de Uso | Aprovação e Pagamento][aprovacaoepagamento]
 * [Especificação de Uso | Confirmação de Retirada][teste]
 * [Especificação de Uso | Entrega do Frete][entregadofrete]
+* [Especificação de Uso | Confirmação de Entrega e Feedback][confirmacaoentregafeedback]
 
 ## **Sequência dos Casos de Uso**
 * [Sequência | Cadastro Frete][sequenciacadastrofrete]
@@ -57,4 +58,4 @@
 [especificacaocadastrocliente]: https://github.com/Pedraum789/projeto-caminhao/wiki/Especifica%C3%A7%C3%A3o-de-Uso-%7C-Cadastro-do-Cliente
 [aprovacaoepagamento]: https://github.com/Pedraum789/projeto-caminhao/wiki/Aprova%C3%A7%C3%A3o-e-Pagamento
 [entregadofrete]: https://github.com/Pedraum789/projeto-caminhao/wiki/Entrega-do-Frete
-
+[confirmacaoentregafeedback]: https://github.com/Pedraum789/projeto-caminhao/wiki/Confirma%C3%A7%C3%A3o-de-Entrega-e-Feedback
