@@ -23,6 +23,7 @@
 * [Especificação de Uso | Cadastro do caminhoneiro][especificacaocaminhoneiro]
 * [Especificação de Uso | Cadastro do Pedido][especificacaocadastrofrete]
 * [Especificação de Uso | Escolha do Pedido][especificacaoescolhapedido]
+* [Especificação de Uso | Aprovação e Pagamento][aprovacaoepagamento]
 * [Especificação de Uso | Confirmação de Retirada][teste]
 
 ## **Sequência dos Casos de Uso**
@@ -53,7 +54,7 @@
 [sequenciacadastrofrete]: https://github.com/Pedraum789/projeto-caminhao/wiki/Sequ%C3%AAncia-do-Caso-de-Uso-%7C-Cadastro-do-Frete
 [diagramaclasses]: https://github.com/Pedraum789/projeto-caminhao/wiki/Diagrama-de-Classes
 [especificacaocadastrocliente]: https://github.com/Pedraum789/projeto-caminhao/wiki/Especifica%C3%A7%C3%A3o-de-Uso-%7C-Cadastro-do-Cliente
-
+[aprovacaoepagamento]: https://github.com/Pedraum789/projeto-caminhao/wiki/Aprova%C3%A7%C3%A3o-e-Pagamento
 
 
 
