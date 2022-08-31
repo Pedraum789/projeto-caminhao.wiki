@@ -16,4 +16,4 @@ Caso algo o caminhoneiro confirme a finalização da entrega sem, de fato, ter e
 
 |   Cliente   |  Caminhoneiro  |    Plataforma    |
 | :---         |     :---      |          :--- |
-| 1 - Recebe a notificação da finalização da entrega do pedido e recusa que a entrega foi de fato realizada. | 3 - Caminhoneiro fica impossibilitado de realizar outras viagens. | 5 - Suporte da plataforma é acionado |
+| 1 - Recebe a notificação da finalização da entrega do pedido e recusa que a entrega foi de fato realizada. | 2 - Caminhoneiro fica impossibilitado de realizar outras viagens. | 3 - Suporte da plataforma é acionado |
