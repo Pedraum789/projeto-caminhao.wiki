@@ -7,3 +7,6 @@
 
 ### Cadastro Caminhoneiro:
 ![cadastroCaminhoneiro](https://user-images.githubusercontent.com/91508134/190286785-5282ae3a-7c42-429f-b45b-4fdc3231e039.jpg)
+
+### Cadastro Caminhão:
+![cadastroCaminhao](https://user-images.githubusercontent.com/91508134/190288269-f364060a-a554-478e-aecb-2e7517046aee.jpg)
