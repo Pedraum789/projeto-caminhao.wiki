@@ -21,6 +21,7 @@
 ## **Especificações de uso**
 * [Especificação de Uso | Cadastro do cliente][especificacaocadastrocliente]
 * [Especificação de Uso | Cadastro do caminhoneiro][especificacaocaminhoneiro]
+* [Especificação de Uso | Cadastro do Caminhão][uccadastrocaminhao]
 * [Especificação de Uso | Cadastro do Pedido][especificacaocadastrofrete]
 * [Especificação de Uso | Escolha do Pedido][especificacaoescolhapedido]
 * [Especificação de Uso | Aprovação e Pagamento][aprovacaoepagamento]
@@ -61,3 +62,4 @@
 [entregadofrete]: https://github.com/Pedraum789/projeto-caminhao/wiki/Entrega-do-Frete
 [confirmacaoentregafeedback]: https://github.com/Pedraum789/projeto-caminhao/wiki/Confirma%C3%A7%C3%A3o-de-Entrega-e-Feedback
 [diagramasequencia]:https://github.com/Pedraum789/projeto-caminhao/wiki/Diagrama-de-Sequ%C3%AAncia
+[uccadastrocaminhao]: https://github.com/Pedraum789/projeto-caminhao/wiki/Especifica%C3%A7%C3%A3o-de-Uso-%7C-Cadastro-do-Caminh%C3%A3o
