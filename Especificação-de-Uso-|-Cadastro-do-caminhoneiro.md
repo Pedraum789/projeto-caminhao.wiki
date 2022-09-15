@@ -1,8 +1,3 @@
-### Nome: Gustavo Velecico
-### R.A: 22120044-7
-
-***
-
 |  |  Cadastro do caminhoneiro |
 | ------------------- | ------------------- |
 | Caso de Uso | Fazer o cadastro do caminhoneiro no aplicativo|
