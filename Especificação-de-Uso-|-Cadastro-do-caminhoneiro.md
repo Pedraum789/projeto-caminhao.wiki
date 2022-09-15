@@ -8,7 +8,7 @@
 | Caso de Uso | Fazer o cadastro do caminhoneiro no aplicativo|
 | Sumário | Transportador realiza o cadastro para obter acesso a aplicação |
 | Atores | Caminhoneiro |
-| Pré-condições | O interessado deve possuir um RG, CNH, número de telefone, veículo, endereço e e-mail válido|
+| Pré-condições | O interessado deve possuir um RG, CNH, número de telefone, endereço e e-mail válido|
 | Pós-condições | Terá um acesso de transportador na aplicação  |
 
 ## Fluxo Principal
