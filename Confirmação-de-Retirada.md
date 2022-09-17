@@ -13,27 +13,26 @@
 
 ### Fluxo Principal
 
-|   Cliente   |  Caminhoneiro  |    Plataforma    |
-| :---         |     :---      |          :--- |
-| - |1 - Caminhoneiro confirma o carregamento do caminhão.|2 - Envia e-mail de confirmação do carregamento ao cliente. |
-| 3 - Confirma que o caminhão foi carregado | 4 - Inicia a viagem ao destino de entrega | 5 - Libera pagina para cliente acessar |
+|  Caminhoneiro  |    Plataforma    |
+|     :---      |          :--- |
+| 1 - Caminhoneiro confirma o carregamento do caminhão assinando o termo de retira e enviando para a plataforma.|2 - Analisa o termo e envia e-mail de confirmando o carregamento do caminhão. |
+| 3 - Inicia a viagem ao destino de entrega | 4 - Libera página de rastreamento para cliente acessar |
 
 
 ### Fluxo Alternativo
 Caso algo ocorra com o caminhoneiro e ele não carregou a carga, porém mesmo assim ele pediu .
 
-|   Cliente   |  Caminhoneiro  |    Plataforma    |
-| :---         |     :---      |          :--- |
-| - |1 - Caminhoneiro confirma o carregamento do caminhão.|2 - Envia e-mail de confirmação do carregamento ao cliente. |
-| 3 - Cliente recusa que carga tenha sido carregada | 4 - Caminhoneiro fica impossibilitado de continuar viagem | 5 - Suporte da plataforma é acionado |
+|  Caminhoneiro  |    Plataforma    |
+|     :---      |          :--- |
+| 1 - Caminhoneiro confirma o carregamento do caminhão enviando o termo de retira sem assinatura do remetente e envia para a plataforma. | 2 - Analisa o termo, encontrando irregularidades, e bloqueia o frete notificando o cliente e o caminhoneiro. |
+| 3 - Caminhoneiro fica impossibilitado de continuar viagem | 4 - Suporte da plataforma é acionado |
 
 
 ### Fluxo Alternativo
 Caso ocorra algum imprevisto durante o frete.
 
-|   Cliente   |  Caminhoneiro  |    Plataforma    |
-| :---         |     :---      |          :--- |
-| - |1 - Caminhoneiro confirma o carregamento do caminhão.|2 - Envia e-mail de confirmação do carregamento ao cliente. |
-| 3 - Confirma que o caminhão foi carregado | 4 - Inicia a viagem ao destino de entrega | 5 - Libera pagina para cliente acessar |
-| 6 - Acompanha o trajeto do caminhoneiro |7 - Imprevisto acontece durante a viagem| 8- Aciona serviços de emergência  |
-|9 - Recebe alerta sobre o ocorrido | - |  - |
+|  Caminhoneiro  |    Plataforma    |
+|     :---      |          :--- |
+| 1 - Caminhoneiro confirma o carregamento do caminhão assinando o termo de retira e enviando para a plataforma.|2 - Analisa o termo e envia e-mail de confirmando o carregamento do caminhão. |
+| 3 - Inicia a viagem ao destino de entrega | 4 - Libera página de rastreamento para cliente acessar |
+| 5 - Imprevisto acontece durante a viagem e o caminhoneiro notifica a plataforma | 6 - Aciona serviços de emergência e notifica o cliente sobre o imprevisto. |
