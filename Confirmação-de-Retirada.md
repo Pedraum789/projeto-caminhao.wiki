@@ -27,12 +27,3 @@ Caso algo ocorra com o caminhoneiro e ele não carregou a carga, porém mesmo as
 | 1 - Caminhoneiro confirma o carregamento do caminhão enviando o termo de retira sem assinatura do remetente e envia para a plataforma. | 2 - Analisa o termo, encontrando irregularidades, e bloqueia o frete notificando o cliente e o caminhoneiro. |
 | 3 - Caminhoneiro fica impossibilitado de continuar viagem | 4 - Suporte da plataforma é acionado |
 
-
-### Fluxo Alternativo
-Caso ocorra algum imprevisto durante o frete.
-
-|  Caminhoneiro  |    Plataforma    |
-|     :---      |          :--- |
-| 1 - Caminhoneiro confirma o carregamento do caminhão assinando o termo de retira e enviando para a plataforma.|2 - Analisa o termo e envia e-mail de confirmando o carregamento do caminhão. |
-| 3 - Inicia a viagem ao destino de entrega | 4 - Libera página de rastreamento para cliente acessar |
-| 5 - Imprevisto acontece durante a viagem e o caminhoneiro notifica a plataforma | 6 - Aciona serviços de emergência e notifica o cliente sobre o imprevisto. |
