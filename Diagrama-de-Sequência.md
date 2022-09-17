@@ -10,3 +10,9 @@
 
 ### Cadastro Caminhão:
 ![cadastroCaminhao](https://user-images.githubusercontent.com/91508134/190288269-f364060a-a554-478e-aecb-2e7517046aee.jpg)
+
+### Escolha do Frete:
+![escolha_pedido](https://user-images.githubusercontent.com/91508134/190867321-1ec3a6e3-2408-4861-bd1d-c15eeac00b35.jpg)
+
+### Aprovação e pagamento:
+![aprovacao_pagamento](https://user-images.githubusercontent.com/91508134/190867345-c8795715-42aa-40d4-86e5-1503ded3e658.jpg)
