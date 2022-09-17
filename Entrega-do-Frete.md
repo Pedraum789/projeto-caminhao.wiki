@@ -9,5 +9,9 @@
 ### Fluxo Principal
 |  Caminhoneiro  |    Plataforma    |
 |     :---      |          :--- |
-|1 - Caminhoneiro realiza o desembarque da carga no local especificado e finaliza a entrega pela plataforma.|2 - Envia uma notificação para o cliente pedindo a confirmação que o pedido foi de fato entregue. |
+|1 - Caminhoneiro realiza o desembarque da carga no local especificado e finaliza a entrega pela plataforma enviando um termo de confirmação assinado pelo destinatário.|2 - Avalia o termo enviado e confirma a finalização do frete para o cliente. |
 
+### Fluxo Alternativo
+|  Caminhoneiro  |    Plataforma    |
+|     :---      |          :--- |
+|1 - Caminhoneiro realiza o desembarque da carga no local especificado e finaliza a entrega pela plataforma não enviando um termo de confirmação assinado pelo destinatário.|2 - Avalia a situação, notifica discrepância para o caminhoneiro. |
