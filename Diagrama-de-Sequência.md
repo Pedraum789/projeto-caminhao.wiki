@@ -16,3 +16,12 @@
 
 ### Aprovação e pagamento:
 ![aprovacao_pagamento](https://user-images.githubusercontent.com/91508134/190867345-c8795715-42aa-40d4-86e5-1503ded3e658.jpg)
+
+### Confirmação de retirada do frete:
+![confirmacao_retirada](https://user-images.githubusercontent.com/91508134/190867377-e4fca026-5506-48c1-b61a-edb06efb1f85.jpg)
+
+### Entrega do frete:
+![entrega_frete](https://user-images.githubusercontent.com/91508134/190867389-fbfb1434-a18f-4f0f-8ef4-4cd771716281.jpg)
+
+### Confirmação de entrega e Feedback:
+![entrega_feedback](https://user-images.githubusercontent.com/91508134/190867415-d659cc7e-6da3-4968-97b5-2e792dbe7055.jpg)
