@@ -1,10 +1,10 @@
-### Cadastro Cliente:
+### Cadastro do Cliente:
 ![cadastroCliente](https://user-images.githubusercontent.com/91508134/191622845-ed2968d2-2255-44ba-b5e6-e882063496c9.jpg)
 
-### Cadastro Caminhoneiro:
+### Cadastro do Caminhoneiro:
 ![cadastroCaminhoneiro](https://user-images.githubusercontent.com/91508134/191622852-830a444a-d2e4-4e76-a117-bd37aa0b7c93.jpg)
 
-### Cadastro Caminhão:
+### Cadastro do Caminhão:
 ![cadastroCaminhao](https://user-images.githubusercontent.com/91508134/190288269-f364060a-a554-478e-aecb-2e7517046aee.jpg)
 
 ### Cadastro do Pedido:
