@@ -11,7 +11,7 @@
 ![a](https://user-images.githubusercontent.com/91508134/190283929-8a754f5e-2e6b-4911-81d0-24f9945d71f6.jpg)
 
 ### Escolha do Pedido:
-![escolha_pedido (1)](https://user-images.githubusercontent.com/91508134/191382928-e324e7c6-45b6-48be-b196-f6bec744aece.jpg)
+![escolha_pedido drawio](https://user-images.githubusercontent.com/35739467/191627579-c58f65f2-60b4-4154-9d9c-87c53392b2bc.png)
 
 ### Aprovação e pagamento:
 ![aprovacao_pagamento (1)](https://user-images.githubusercontent.com/91508134/191625117-f9f5bf60-6c72-4500-bf2b-86490028291f.jpg)
