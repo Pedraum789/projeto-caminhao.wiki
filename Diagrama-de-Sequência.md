@@ -10,7 +10,7 @@
 ### Cadastro do Pedido:
 ![a](https://user-images.githubusercontent.com/91508134/190283929-8a754f5e-2e6b-4911-81d0-24f9945d71f6.jpg)
 
-### Escolha do Frete:
+### Escolha do Pedido:
 ![escolha_pedido (1)](https://user-images.githubusercontent.com/91508134/191382928-e324e7c6-45b6-48be-b196-f6bec744aece.jpg)
 
 ### Aprovação e pagamento:
