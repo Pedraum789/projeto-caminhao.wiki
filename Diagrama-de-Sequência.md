@@ -7,7 +7,7 @@
 ### Cadastro Caminhão:
 ![cadastroCaminhao](https://user-images.githubusercontent.com/91508134/190288269-f364060a-a554-478e-aecb-2e7517046aee.jpg)
 
-### Cadastro Frete:
+### Cadastro do Pedido:
 ![a](https://user-images.githubusercontent.com/91508134/190283929-8a754f5e-2e6b-4911-81d0-24f9945d71f6.jpg)
 
 ### Escolha do Frete:
