@@ -23,4 +23,4 @@
 ![entrega_frete](https://user-images.githubusercontent.com/91508134/191383798-25fb8c7f-bbb8-4452-97c0-a1c3c5daeba5.jpg)
 
 ### Confirmação de entrega e Feedback:
-![entrega_feedback](https://user-images.githubusercontent.com/91508134/190867415-d659cc7e-6da3-4968-97b5-2e792dbe7055.jpg)
+![entrega_feedback](https://user-images.githubusercontent.com/91508134/191627943-b653b953-474a-4c79-b728-69627e35daf6.jpg)
