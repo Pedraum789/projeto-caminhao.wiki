@@ -14,7 +14,7 @@
 ![escolha_pedido (1)](https://user-images.githubusercontent.com/91508134/191382928-e324e7c6-45b6-48be-b196-f6bec744aece.jpg)
 
 ### Aprovação e pagamento:
-![aprovacao_pagamento](https://user-images.githubusercontent.com/91508134/191383447-500ce2e0-ab73-40f4-94e8-1f1ea2df6b76.jpg)
+![aprovacao_pagamento](https://user-images.githubusercontent.com/91508134/191623403-0d1f2001-9502-421a-b181-f623eea685a9.jpg)
 
 ### Confirmação de retirada do frete:
 ![confirmacao_retirada](https://user-images.githubusercontent.com/91508134/191383598-f2ff53e1-b220-4ce3-a810-abbba4daf1df.jpg)
