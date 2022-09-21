@@ -8,7 +8,7 @@
 ![cadastroCaminhao](https://user-images.githubusercontent.com/91508134/190288269-f364060a-a554-478e-aecb-2e7517046aee.jpg)
 
 ### Cadastro do Pedido:
-![a](https://user-images.githubusercontent.com/91508134/190283929-8a754f5e-2e6b-4911-81d0-24f9945d71f6.jpg)
+![a (1)](https://user-images.githubusercontent.com/35739467/191628648-c534a213-6cfd-4195-9117-324ac8a2e8cd.jpg)
 
 ### Escolha do Pedido:
 ![escolha_pedido drawio (1)](https://user-images.githubusercontent.com/35739467/191627968-c5da876a-a00c-401a-8be1-f397dc5ce1d9.png)
