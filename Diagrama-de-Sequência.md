@@ -1,8 +1,8 @@
 ### Cadastro Cliente:
-![a](https://user-images.githubusercontent.com/91508134/191381216-80e1ea06-fc6f-4bc9-994b-555356ec50b3.jpg)
+![cadastroCliente](https://user-images.githubusercontent.com/91508134/191622845-ed2968d2-2255-44ba-b5e6-e882063496c9.jpg)
 
 ### Cadastro Caminhoneiro:
-![cadastroCliente](https://user-images.githubusercontent.com/91508134/191381258-95d75fd6-324c-4a37-8c6d-d8b7a0e80107.jpg)
+![cadastroCaminhoneiro](https://user-images.githubusercontent.com/91508134/191622852-830a444a-d2e4-4e76-a117-bd37aa0b7c93.jpg)
 
 ### Cadastro Caminhão:
 ![cadastroCaminhao](https://user-images.githubusercontent.com/91508134/190288269-f364060a-a554-478e-aecb-2e7517046aee.jpg)
