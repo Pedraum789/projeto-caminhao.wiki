@@ -1,7 +1,3 @@
-### Cadastro Frete:
-![a](https://user-images.githubusercontent.com/91508134/190283929-8a754f5e-2e6b-4911-81d0-24f9945d71f6.jpg)
-
-
 ### Cadastro Cliente:
 ![a](https://user-images.githubusercontent.com/91508134/191381216-80e1ea06-fc6f-4bc9-994b-555356ec50b3.jpg)
 
@@ -10,6 +6,9 @@
 
 ### Cadastro Caminhão:
 ![cadastroCaminhao](https://user-images.githubusercontent.com/91508134/190288269-f364060a-a554-478e-aecb-2e7517046aee.jpg)
+
+### Cadastro Frete:
+![a](https://user-images.githubusercontent.com/91508134/190283929-8a754f5e-2e6b-4911-81d0-24f9945d71f6.jpg)
 
 ### Escolha do Frete:
 ![escolha_pedido (1)](https://user-images.githubusercontent.com/91508134/191382928-e324e7c6-45b6-48be-b196-f6bec744aece.jpg)
