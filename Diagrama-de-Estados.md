@@ -18,3 +18,6 @@
 
 ### Diagrama de Estados - Classe **Caminhoneiro**:
 ![diag_Caminhoneiro](https://user-images.githubusercontent.com/91508134/192903980-da601241-db1c-48d1-a9f0-79beafab770b.jpg)
+
+### Diagrama de Estados - Classe **Avaliar**:
+![avaliacao](https://user-images.githubusercontent.com/73506802/192904869-7a6b7815-1ae2-49cf-a0a0-efb575462ce7.jpg)
