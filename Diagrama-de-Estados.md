@@ -2,10 +2,10 @@
 ![diag_usuario](https://user-images.githubusercontent.com/91508134/192903778-6ef7b819-72fb-4744-a616-e16db21069f7.jpg)
 
 ### Diagrama de Estados - Classe **ClienteJuridico**:
-![cadastroJuridico](https://user-images.githubusercontent.com/73506802/192904802-6b6f29cf-e695-45d0-8209-796f8e2da91a.jpg)
+
 
 ### Diagrama de Estados - Classe **ClienteFisico**:
-![cadastroFisico](https://user-images.githubusercontent.com/73506802/192904814-0000a079-c9ed-4d5c-b150-9b6016dd6eca.jpg)
+
 
 ### Diagrama de Estados - Classe **AutenticarUsuario**:
 ![diag_autlogin](https://user-images.githubusercontent.com/91508134/192903831-e0208033-7ec8-41b1-884a-d45022532c27.jpg)
