@@ -35,6 +35,7 @@
 ## **UML**
 * [Diagrama de Classes][diagramaclasses]
 * [Diagrama de Sequência][diagramasequencia]
+* [Diagrama de Estados][diagramadeestados]
 
 [home]: https://github.com/Pedraum789/projeto-caminhao/wiki
 [entendendoonegocio]: https://github.com/Pedraum789/projeto-caminhao/wiki/Entendendo-o-cen%C3%A1rio-de-neg%C3%B3cio
@@ -63,3 +64,4 @@
 [confirmacaoentregafeedback]: https://github.com/Pedraum789/projeto-caminhao/wiki/Confirma%C3%A7%C3%A3o-de-Entrega-e-Feedback
 [diagramasequencia]:https://github.com/Pedraum789/projeto-caminhao/wiki/Diagrama-de-Sequ%C3%AAncia
 [uccadastrocaminhao]: https://github.com/Pedraum789/projeto-caminhao/wiki/Especifica%C3%A7%C3%A3o-de-Uso-%7C-Cadastro-do-Caminh%C3%A3o
+[diagramadeestados]: https://github.com/Pedraum789/projeto-caminhao/wiki/Diagrama-de-Estados
