@@ -2,11 +2,12 @@
 ![diag_usuario](https://user-images.githubusercontent.com/91508134/192903778-6ef7b819-72fb-4744-a616-e16db21069f7.jpg)
 
 ### Diagrama de Estados - Classe **ClienteJuridico**:
-![cadastroJuridico (1)](https://user-images.githubusercontent.com/73506802/192905843-c3fef493-9946-4742-bac3-82a23cae2477.jpg)
+![cadastroJuridico](https://user-images.githubusercontent.com/73506802/192906089-9596f683-e283-4a28-a3fc-43bde9bfdd2b.jpg)
 
 
 ### Diagrama de Estados - Classe **ClienteFisico**:
-![cadastroJuridico (1)](https://user-images.githubusercontent.com/73506802/192905896-6c8655f3-6096-45dd-b216-dbb2172aa5c5.jpg)
+![cadastroJuridico](https://user-images.githubusercontent.com/73506802/192906075-fd93ed25-b517-4d39-89f7-d0f1f954d61c.jpg)
+
 
 
 ### Diagrama de Estados - Classe **AutenticarUsuario**:
