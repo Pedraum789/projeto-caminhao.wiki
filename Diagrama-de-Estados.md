@@ -17,7 +17,7 @@
 ![diag_Caminhao](https://user-images.githubusercontent.com/91508134/192903931-2f88a2c8-64d3-4535-9c25-19b0629ece50.jpg)
 
 ### Diagrama de Estados - Classe **Caminhoneiro**:
-![diag_Caminhoneiro (1)](https://user-images.githubusercontent.com/91508134/193596016-e185e911-e17f-4c8c-a2e3-089ecfc6495a.jpg)
+![diag_Caminhoneiro (2)](https://user-images.githubusercontent.com/91508134/193596231-e455b798-f895-4e50-80a6-3883db11e0ba.jpg)
 
 ### Diagrama de Estados - Classe **Frete**:
 ![diag_usuario](https://user-images.githubusercontent.com/91508134/193573623-d2b88210-e7f4-461b-9f0e-8950bb7b3fd7.png)
