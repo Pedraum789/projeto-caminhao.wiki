@@ -8,10 +8,10 @@
 ![diag_autlogin](https://user-images.githubusercontent.com/91508134/193574094-725af35f-3267-4b2c-b47c-fcf740d11dd4.jpg)
 
 ### Diagrama de Estados - Classe **ClienteJuridico**:
-![cadastroJuridico (1)](https://user-images.githubusercontent.com/73506802/192906640-37a90ad2-6fae-4df7-95a6-f1a6ed64c788.jpg)
+![cadastroJuridico](https://user-images.githubusercontent.com/91508134/193603825-56cde63a-3f15-43db-8ae8-73f3b29b1ba2.jpg)
 
 ### Diagrama de Estados - Classe **ClienteFisico**:
-![cadastroJuridico (1)](https://user-images.githubusercontent.com/73506802/192906662-7182936a-e92f-4e3b-89cc-17b3ca065e5e.jpg)
+![cadastroJuridico](https://user-images.githubusercontent.com/91508134/193603841-0f357da3-3467-46cf-b799-f4c765631157.jpg)
 
 ### Diagrama de Estados - Classe **Caminhao**:
 ![diag_Caminhao](https://user-images.githubusercontent.com/91508134/192903931-2f88a2c8-64d3-4535-9c25-19b0629ece50.jpg)
