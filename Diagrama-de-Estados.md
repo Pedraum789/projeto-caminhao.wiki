@@ -4,14 +4,8 @@
 ### Diagrama de Estados - Classe **ClienteJuridico**:
 ![cadastroJuridico (1)](https://user-images.githubusercontent.com/73506802/192906640-37a90ad2-6fae-4df7-95a6-f1a6ed64c788.jpg)
 
-
 ### Diagrama de Estados - Classe **ClienteFisico**:
 ![cadastroJuridico (1)](https://user-images.githubusercontent.com/73506802/192906662-7182936a-e92f-4e3b-89cc-17b3ca065e5e.jpg)
-
-
-
-### Diagrama de Estados - Classe **AutenticarUsuario**:
-![diag_autlogin](https://user-images.githubusercontent.com/91508134/192903831-e0208033-7ec8-41b1-884a-d45022532c27.jpg)
 
 ### Diagrama de Estados - Classe **HistoricoPagamento**:
 ![diag_HistPagamento](https://user-images.githubusercontent.com/91508134/192903891-4da799ce-c617-4517-a4e3-526ed8762223.jpg)
@@ -21,6 +15,9 @@
 
 ### Diagrama de Estados - Classe **Caminhoneiro**:
 ![diag_Caminhoneiro](https://user-images.githubusercontent.com/91508134/193570999-e77fa0cd-542f-4d65-b2d8-eeb69b0bed9b.jpg)
+
+### Diagrama de Estados - Classe **Frete**:
+![diag_usuario](https://user-images.githubusercontent.com/91508134/193573623-d2b88210-e7f4-461b-9f0e-8950bb7b3fd7.png)
 
 ### Diagrama de Estados - Classe **Avaliar**:
 ![avaliacao (1)](https://user-images.githubusercontent.com/73506802/192906783-2637196a-3094-4b93-aa00-ff9eb8b020da.jpg)
