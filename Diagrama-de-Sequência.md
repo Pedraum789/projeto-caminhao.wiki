@@ -20,7 +20,7 @@
 ![confirmacao_retirada](https://user-images.githubusercontent.com/91508134/191383598-f2ff53e1-b220-4ce3-a810-abbba4daf1df.jpg)
 
 ### Entrega do frete:
-![entrega_frete](https://user-images.githubusercontent.com/91508134/191383798-25fb8c7f-bbb8-4452-97c0-a1c3c5daeba5.jpg)
+![entrega_frete](https://user-images.githubusercontent.com/91508134/193593309-c855823d-25e2-4788-84b9-2febbf2422b2.jpg)
 
 ### Confirmação de entrega e Feedback:
 ![entrega_feedback](https://user-images.githubusercontent.com/91508134/193591275-002f1451-5238-4b80-86a9-4fc9d402e711.jpg)
