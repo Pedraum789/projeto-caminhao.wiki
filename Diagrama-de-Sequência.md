@@ -17,10 +17,10 @@
 ![aprovacao_pagamento drawio](https://user-images.githubusercontent.com/91508134/191628796-5a7c1fc8-a449-48d1-9ea6-49e4c98306cb.png)
 
 ### Confirmação de retirada do frete:
-![confirmacao_retirada](https://user-images.githubusercontent.com/91508134/191383598-f2ff53e1-b220-4ce3-a810-abbba4daf1df.jpg)
+![entrega_frete (3)](https://user-images.githubusercontent.com/91508134/193594497-4f9f0470-b631-42b8-ad0f-7179bf625113.jpg)
 
 ### Entrega do frete:
-![entrega_frete](https://user-images.githubusercontent.com/91508134/193593309-c855823d-25e2-4788-84b9-2febbf2422b2.jpg)
+![entrega_frete (2)](https://user-images.githubusercontent.com/91508134/193594223-d39e6929-e94c-43f0-9aab-86992359f5c1.jpg)
 
 ### Confirmação de entrega e Feedback:
 ![entrega_feedback](https://user-images.githubusercontent.com/91508134/193591275-002f1451-5238-4b80-86a9-4fc9d402e711.jpg)
