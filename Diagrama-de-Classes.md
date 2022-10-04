@@ -1,1 +1,1 @@
-![diagra (1)](https://user-images.githubusercontent.com/73506802/191628193-22759e3a-dc4a-43e9-ab07-a2207344803c.jpg)
+![diagrama de classe 2 0](https://user-images.githubusercontent.com/73506802/193948434-9e11339e-9731-4846-b451-a5dff33cc590.jpg)
