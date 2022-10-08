@@ -1,2 +1,2 @@
 ## Diagrama de Componentes
-![componentes](https://user-images.githubusercontent.com/73506802/194679075-778c9f52-75ca-49c7-96d5-3d6bf92c927d.jpg)
+![componentes](https://user-images.githubusercontent.com/73506802/194679407-4a31c8d0-9dce-4b6b-87c4-82b48aeef07b.jpg)
