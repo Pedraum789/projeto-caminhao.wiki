@@ -37,6 +37,7 @@
 * [Diagrama de Sequência][diagramasequencia]
 * [Diagrama de Estados][diagramadeestados]
 * [Diagrama de Atividades][diagramaatividades]
+* [Diagrama de Componentes][diagramacomponentes]
 
 [home]: https://github.com/Pedraum789/projeto-caminhao/wiki
 [entendendoonegocio]: https://github.com/Pedraum789/projeto-caminhao/wiki/Entendendo-o-cen%C3%A1rio-de-neg%C3%B3cio
@@ -67,3 +68,4 @@
 [uccadastrocaminhao]: https://github.com/Pedraum789/projeto-caminhao/wiki/Especifica%C3%A7%C3%A3o-de-Uso-%7C-Cadastro-do-Caminh%C3%A3o
 [diagramadeestados]: https://github.com/Pedraum789/projeto-caminhao/wiki/Diagrama-de-Estados
 [diagramaatividades]: https://github.com/Pedraum789/projeto-caminhao/wiki/Diagrama-de-Atividades
+[diagramacomponentes]: https://github.com/Pedraum789/projeto-caminhao/wiki/Diagrama-de-Componentes
