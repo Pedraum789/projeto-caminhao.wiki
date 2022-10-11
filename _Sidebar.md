@@ -38,6 +38,7 @@
 * [Diagrama de Estados][diagramadeestados]
 * [Diagrama de Atividades][diagramaatividades]
 * [Diagrama de Componentes][diagramacomponentes]
+* [Diagrama de Implantação][diagramaimplantacao]
 
 [home]: https://github.com/Pedraum789/projeto-caminhao/wiki
 [entendendoonegocio]: https://github.com/Pedraum789/projeto-caminhao/wiki/Entendendo-o-cen%C3%A1rio-de-neg%C3%B3cio
@@ -69,3 +70,4 @@
 [diagramadeestados]: https://github.com/Pedraum789/projeto-caminhao/wiki/Diagrama-de-Estados
 [diagramaatividades]: https://github.com/Pedraum789/projeto-caminhao/wiki/Diagrama-de-Atividades
 [diagramacomponentes]: https://github.com/Pedraum789/projeto-caminhao/wiki/Diagrama-de-Componentes
+[diagramaimplantacao]: https://github.com/Pedraum789/projeto-caminhao/wiki/Diagrama-de-Implanta%C3%A7%C3%A3o
